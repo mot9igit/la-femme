@@ -74,7 +74,7 @@
   justify-content: center;
   width: 48px;
   height: 48px;
-  border-radius: 16px;
+  border-radius: $radius-sm;
   background: var(--secondary-soft);
   color: var(--secondary-color);
   font-size: 19px;
@@ -128,7 +128,7 @@
   flex: 0 0 auto;
   width: 52px;
   height: 52px;
-  border-radius: 16px;
+  border-radius: $radius-sm;
   background: var(--white);
   color: var(--secondary-color);
   font-size: 22px;
@@ -137,7 +137,7 @@
   @media (max-width: $phones) {
     width: 44px;
     height: 44px;
-    border-radius: 14px;
+    border-radius: $radius-sm;
     font-size: 19px;
   }
 }

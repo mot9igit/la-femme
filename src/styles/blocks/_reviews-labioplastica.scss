@@ -57,7 +57,7 @@
   height: 48px;
   padding: 0;
   border: 1.5px solid var(--border-2);
-  border-radius: 50%;
+  border-radius: $radius-sm;
   background: var(--white);
   color: var(--text);
   font-size: 15px;
@@ -129,7 +129,7 @@
   justify-content: center;
   width: 36px;
   height: 36px;
-  border-radius: 50%;
+  border-radius: $radius-xs;
   background: var(--brand-lilac-soft);
   color: var(--primary-color);
   font-size: 13px;
@@ -224,7 +224,7 @@
   position: static;
   height: 3px;
   margin-top: 28px;
-  border-radius: $radius-pill;
+  border-radius: 100px;
   background: var(--border);
   overflow: hidden;
 }

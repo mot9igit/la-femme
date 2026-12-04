@@ -45,11 +45,11 @@ $hover-lift: -3px; // подъём карточек при наведении, �
 
 $radius-xs:  8px;
 $radius-sm:  12px;
-$radius:     20px;
-$radius-lg:  28px;
-$radius-xl:  40px;
-$radius-pill: 100px;
-$radius-btn:  12px;
+$radius:     16px;
+$radius-lg:  20px;
+$radius-xl:  24px;
+$radius-pill: 8px; // текстовые плашки, бейджи и фильтры: без овальных торцов
+$radius-btn:  10px;
 
 $shadow-sm: 0 2px 8px rgba(23, 20, 31, 0.05);
 $shadow:    0 10px 30px rgba(23, 20, 31, 0.07);

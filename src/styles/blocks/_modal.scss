@@ -51,7 +51,7 @@ body.is-modal-open { overflow: hidden; }
   width: 40px;
   height: 40px;
   border: 1.5px solid var(--border);
-  border-radius: 50%;
+  border-radius: $radius-xs;
   background: var(--white);
   color: var(--text-soft);
   font-size: 16px;
@@ -172,7 +172,7 @@ a.modal__contact:hover .modal__contact-value { color: var(--primary-color); }
   width: 64px;
   height: 64px;
   margin-bottom: 8px;
-  border-radius: 50%;
+  border-radius: $radius-sm;
   background: var(--primary-soft);
   color: var(--primary-color);
   font-size: 30px;
