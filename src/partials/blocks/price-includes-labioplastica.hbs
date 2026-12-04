@@ -2,37 +2,80 @@
   <div class="dart-container">
 
     <div class="section__header price-includes__header reveal">
-      <span class="section__eyebrow">{{priceIncludes.eyebrow}}</span>
-      <h2 id="price-includes-title">{{priceIncludes.title}}</h2>
-      <p class="section__desc">{{priceIncludes.text}}</p>
+      <span class="section__eyebrow">Стоимость</span>
+      <h2 id="price-includes-title">Что входит в стоимость</h2>
+      <p class="section__desc">Понятная стоимость операции — без скрытых доплат. Вот что уже включено.</p>
     </div>
 
     <div class="price-includes__receipt reveal">
       <div class="price-includes__receipt-head">
         <div class="price-includes__price-block">
-          <span class="price-includes__price-label">{{priceIncludes.priceLabel}}</span>
-          <strong class="price-includes__price">{{money priceIncludes.price}}</strong>
+          <span class="price-includes__price-label">Фиксированная стоимость</span>
+          <strong class="price-includes__price">32 500 ₽</strong>
         </div>
         <span class="price-includes__badge">
           <i class="fa-solid fa-check" aria-hidden="true"></i>
-          {{priceIncludes.badge}}
+          Включено
         </span>
       </div>
 
       <div class="price-includes__divider" aria-hidden="true"></div>
 
       <ul class="price-includes__grid">
-        {{#each priceIncludes.items}}
         <li class="price-includes__card">
           <div class="price-includes__card-head">
             <span class="price-includes__check">
               <i class="fa-solid fa-check" aria-hidden="true"></i>
             </span>
-            <h3 class="price-includes__card-title">{{this.title}}</h3>
+            <h3 class="price-includes__card-title">Консультация и осмотр врача</h3>
           </div>
-          <p class="price-includes__card-text">{{this.text}}</p>
+          <p class="price-includes__card-text">Осмотр, ответы на вопросы и рекомендации.</p>
         </li>
-        {{/each}}
+        <li class="price-includes__card">
+          <div class="price-includes__card-head">
+            <span class="price-includes__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <h3 class="price-includes__card-title">Подготовка к операции</h3>
+          </div>
+          <p class="price-includes__card-text">Рекомендации для подготовки к процедуре.</p>
+        </li>
+        <li class="price-includes__card">
+          <div class="price-includes__card-head">
+            <span class="price-includes__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <h3 class="price-includes__card-title">Операция по лабиопластике</h3>
+          </div>
+          <p class="price-includes__card-text">Хирургическая коррекция, методика подбирается индивидуально.</p>
+        </li>
+        <li class="price-includes__card">
+          <div class="price-includes__card-head">
+            <span class="price-includes__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <h3 class="price-includes__card-title">Палата и восстановление</h3>
+          </div>
+          <p class="price-includes__card-text">Пребывание в палате после операции.</p>
+        </li>
+        <li class="price-includes__card">
+          <div class="price-includes__card-head">
+            <span class="price-includes__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <h3 class="price-includes__card-title">Послеоперационный осмотр</h3>
+          </div>
+          <p class="price-includes__card-text">Контрольный осмотр врача после операции.</p>
+        </li>
+        <li class="price-includes__card">
+          <div class="price-includes__card-head">
+            <span class="price-includes__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <h3 class="price-includes__card-title">Рекомендации и сопровождение</h3>
+          </div>
+          <p class="price-includes__card-text">Рекомендации по уходу и поддержка на этапе восстановления.</p>
+        </li>
       </ul>
 
       <div class="price-includes__divider" aria-hidden="true"></div>
@@ -42,10 +85,24 @@
           <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
         </span>
         <div class="price-includes__note-body">
-          <h3 class="price-includes__note-title" id="price-includes-note-title">{{priceIncludes.note.title}}</h3>
-          <p class="price-includes__note-text">{{priceIncludes.note.text}}</p>
+          <h3 class="price-includes__note-title" id="price-includes-note-title">Оплачивается отдельно</h3>
+          <p class="price-includes__note-text">Фиксированная стоимость 32 500 ₽. Отдельно оплачиваются общая анестезия и анализы, если они необходимы.</p>
         </div>
       </aside>
+    </div>
+
+    <div class="price-includes__actions reveal">
+      <button
+        type="button"
+        class="dart-btn dart-btn-primary"
+        data-modal-open
+        data-modal-message="Хочу записаться на консультацию по лабиопластике."
+        aria-haspopup="dialog"
+        aria-controls="booking-modal"
+      >
+        Записаться на консультацию
+        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+      </button>
     </div>
 
   </div>

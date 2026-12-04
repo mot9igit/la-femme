@@ -14,17 +14,60 @@
 
     <div class="faq__layout">
       <div class="faq__list" data-accordion>
-        {{#each faq}}
-        <details class="faq__item"{{#if @index}}{{else}} open{{/if}}>
+        <details class="faq__item" open>
           <summary class="faq__question">
-            <span>{{this.q}}</span>
+            <span>Как оставить заявку?</span>
             <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
           </summary>
           <div class="faq__answer">
-            <p>{{this.a}}</p>
+            <p>Заполните форму на сайте, позвоните или напишите в мессенджер. Специалист свяжется с вами, уточнит задачу и предложит следующий шаг.</p>
           </div>
         </details>
-        {{/each}}
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Сколько стоит работа?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Стоимость зависит от задачи и объёма. В блоке услуг указаны ориентиры, а точную цену специалист называет после обсуждения деталей.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Сколько времени занимает проект?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Срок зависит от состава работ. После согласования задачи вы получите план с этапами и датами.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Можно ли обсудить задачу онлайн?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Да. Созвонитесь или напишите в удобный мессенджер — формат работы можно выбрать на первом созвоне.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Какие гарантии вы даёте?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Условия и ответственность фиксируются в договоре. Если результат не соответствует согласованному ТЗ, правки обсуждаются отдельно.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Как происходит оплата?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Порядок оплаты зависит от формата работы. Обычно это предоплата за старт и оплата остатка после сдачи этапа или проекта.</p>
+          </div>
+        </details>
       </div>
 
       <aside class="faq__aside">
@@ -35,14 +78,14 @@
             Свяжитесь удобным способом — консультация бесплатная и ни к чему не обязывает.
           </p>
           <div class="faq__aside-actions">
-            <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-primary dart-btn-block">
-              <i class="fa-solid fa-phone" aria-hidden="true"></i> {{site.phone}}
+            <a href="tel:+74994954905" class="dart-btn dart-btn-primary dart-btn-block">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> +7 (499) 495-49-05
             </a>
-            <a href="{{site.whatsapp}}" class="dart-btn dart-btn-whatsapp dart-btn-block" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Написать в WhatsApp
-            </a>
-            <a href="{{site.telegram}}" class="dart-btn dart-btn-telegram dart-btn-block" target="_blank" rel="noopener">
-              <i class="fa-brands fa-telegram" aria-hidden="true"></i> Написать в Telegram
+            <a href="https://max.ru/lafemme" class="dart-btn dart-btn-max dart-btn-block" target="_blank" rel="noopener">
+              <svg class="max-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85" clip-rule="evenodd"></path>
+              </svg>
+ Написать в MAX
             </a>
           </div>
         </div>

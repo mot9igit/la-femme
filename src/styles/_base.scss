@@ -24,6 +24,17 @@ body {
 }
 
 /* ---------------------------------------------------------------
+   ИКОНКА МЕССЕНДЖЕРА MAX
+---------------------------------------------------------------- */
+.max-icon {
+  display: inline-block;
+  width: 1.25em;
+  height: 1.25em;
+  flex: 0 0 auto;
+  vertical-align: middle;
+}
+
+/* ---------------------------------------------------------------
    КНОПКИ
 ---------------------------------------------------------------- */
 .dart-btn {
@@ -33,7 +44,7 @@ body {
   align-items: center;
   gap: 10px;
   padding: 18px 32px;
-  border-radius: $radius-pill;
+  border-radius: $radius-btn;
   font-family: inherit;
   font-style: normal;
   font-weight: 600;
@@ -43,6 +54,9 @@ body {
   text-align: center;
   cursor: pointer;
   border: 1.5px solid transparent;
+  // Градиент должен закрашивать и область прозрачной рамки, иначе по краю
+  // остаётся тонкая светлая полоска (особенно заметна слева у MAX-кнопки).
+  background-origin: border-box;
   transition: background-color .2s ease, color .2s ease, border-color .2s ease,
     box-shadow .2s ease, transform .2s ease;
 
@@ -52,7 +66,7 @@ body {
   }
 
   &.dart-btn-primary {
-    background: var(--cta-gradient);
+    background-image: var(--cta-gradient);
     color: var(--white);
     box-shadow: 0 8px 20px rgba(198, 54, 120, .22);
     &:hover {
@@ -92,16 +106,13 @@ body {
     }
   }
 
-  &.dart-btn-whatsapp {
+  &.dart-btn-max {
     color: var(--white);
-    background: #25D366;
-    &:hover { color: var(--white); background: #1EB152; }
-  }
-
-  &.dart-btn-telegram {
-    color: var(--white);
-    background: #2AABEE;
-    &:hover { color: var(--white); background: #1B8FCB; }
+    background-image: linear-gradient(135deg, #7B4DFF 0%, #00C2FF 100%);
+    &:hover {
+      color: var(--white);
+      background-image: linear-gradient(135deg, #6A3BEF 0%, #00A9DE 100%);
+    }
   }
 
   &.dart-btn-ghost-light {

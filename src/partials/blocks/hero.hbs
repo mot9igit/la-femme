@@ -8,51 +8,70 @@
     <div class="hero__col hero__col--text">
       <span class="hero__eyebrow">
         <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-        {{hero.eyebrow}}
+        Коротко о вашем предложении
       </span>
 
-      <h1 class="hero__title">{{hero.title}}</h1>
+      <h1 class="hero__title">Заголовок первого экрана с главной выгодой</h1>
 
-      <p class="hero__subtitle">{{hero.subtitle}}</p>
+      <p class="hero__subtitle">Опишите, что вы делаете, для кого и почему к вам стоит обратиться. Достаточно одного-двух предложений.</p>
 
       <div class="hero__actions">
-        <a href="{{hero.primaryCta.href}}" class="dart-btn dart-btn-primary dart-btn-large">
-          {{hero.primaryCta.label}}
+        <a href="#booking" class="dart-btn dart-btn-primary dart-btn-large">
+          Оставить заявку
           <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
         </a>
-        <a href="{{hero.secondaryCta.href}}" class="dart-btn dart-btn-outline dart-btn-large">
+        <a href="#services" class="dart-btn dart-btn-outline dart-btn-large">
           <i class="fa-solid fa-tag" aria-hidden="true"></i>
-          {{hero.secondaryCta.label}}
+          Смотреть услуги
         </a>
       </div>
 
       <div class="hero__tels">
-        <a href="tel:{{site.phoneHref}}" class="hero__tel">
+        <a href="tel:+74994954905" class="hero__tel">
           <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
-          {{site.phone}}
+          +7 (499) 495-49-05
         </a>
         <span class="hero__tel-note">
           <i class="fa-solid fa-clock" aria-hidden="true"></i>
-          Отвечаем в рабочее время, {{site.hoursShort}}
+          Отвечаем в рабочее время, Пн–Вс 9:00–20:00
         </span>
       </div>
 
       <ul class="hero__points">
-        {{#each hero.points}}
-        <li>{{this}}</li>
-        {{/each}}
+        <li>Первый пункт с ключевой выгодой</li>
+        <li>Второй пункт — про процесс или результат</li>
+        <li>Третий пункт — про гарантии или условия</li>
       </ul>
 
       <div class="hero__facts">
-        {{#each hero.facts}}
-        <div class="hero__fact{{#if this.accent}} hero__fact--accent{{/if}}">
-          <i class="{{this.icon}}" aria-hidden="true"></i>
+        <div class="hero__fact hero__fact--accent">
+          <i class="fa-solid fa-star" aria-hidden="true"></i>
           <div class="hero__fact-body">
-            <span class="hero__fact-value">{{this.value}}</span>
-            <span class="hero__fact-label">{{this.label}}</span>
+            <span class="hero__fact-value">4,9</span>
+            <span class="hero__fact-label">средняя оценка</span>
           </div>
         </div>
-        {{/each}}
+        <div class="hero__fact">
+          <i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+          <div class="hero__fact-body">
+            <span class="hero__fact-value">96</span>
+            <span class="hero__fact-label">отзывов</span>
+          </div>
+        </div>
+        <div class="hero__fact">
+          <i class="fa-solid fa-award" aria-hidden="true"></i>
+          <div class="hero__fact-body">
+            <span class="hero__fact-value">с 2015</span>
+            <span class="hero__fact-label">на рынке</span>
+          </div>
+        </div>
+        <div class="hero__fact">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+          <div class="hero__fact-body">
+            <span class="hero__fact-value">Ваш город</span>
+            <span class="hero__fact-label">удобное расположение</span>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -60,17 +79,17 @@
       <figure class="hero__compare" data-compare>
         <div class="hero__compare-stage" data-compare-stage>
           <img class="hero__compare-img hero__compare-img--before"
-               src="{{hero.compare.before}}"
-               alt="{{hero.compare.alt}}"
+               src="/assets/img/placeholders/case-1-before.svg"
+               alt="Пример работы до и после"
                width="1000" height="750" fetchpriority="high">
           <img class="hero__compare-img hero__compare-img--after hero__compare-clip"
                data-compare-clip
-               src="{{hero.compare.after}}"
-               alt="{{hero.compare.alt}}"
+               src="/assets/img/placeholders/case-1-after.svg"
+               alt="Пример работы до и после"
                width="1000" height="750" fetchpriority="high">
 
-          <span class="hero__compare-tag hero__compare-tag--before">{{hero.compare.beforeLabel}}</span>
-          <span class="hero__compare-tag hero__compare-tag--after">{{hero.compare.afterLabel}}</span>
+          <span class="hero__compare-tag hero__compare-tag--before">До</span>
+          <span class="hero__compare-tag hero__compare-tag--after">После</span>
 
           <button type="button" class="hero__compare-handle" data-compare-handle
                   aria-label="Перетащите, чтобы сравнить до и после"
@@ -79,8 +98,8 @@
           </button>
         </div>
         <figcaption class="hero__compare-caption">
-          <span class="hero__compare-title">{{hero.compare.title}}</span>
-          <span class="hero__compare-note">{{hero.compare.note}}</span>
+          <span class="hero__compare-title">Пример работы</span>
+          <span class="hero__compare-note">Короткое описание кейса</span>
         </figcaption>
       </figure>
 

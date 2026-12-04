@@ -13,47 +13,56 @@
     </div>
 
     <div class="dart-chips portfolio__filters" role="group" aria-label="Фильтр работ">
-      {{#each caseFilters}}
-      <button type="button" class="dart-chips__btn{{#if @index}}{{else}} is-active{{/if}}"
-              data-case-filter="{{this.id}}" aria-pressed="{{#if @index}}false{{else}}true{{/if}}">
-        {{this.label}}
+      <button type="button" class="dart-chips__btn is-active"
+              data-case-filter="all" aria-pressed="true">
+        Все работы
       </button>
-      {{/each}}
+      <button type="button" class="dart-chips__btn"
+              data-case-filter="design" aria-pressed="false">
+        Дизайн
+      </button>
+      <button type="button" class="dart-chips__btn"
+              data-case-filter="development" aria-pressed="false">
+        Вёрстка
+      </button>
+      <button type="button" class="dart-chips__btn"
+              data-case-filter="support" aria-pressed="false">
+        Поддержка
+      </button>
     </div>
 
     <ul class="portfolio__grid" data-case-grid>
-      {{#each cases}}
-      <li class="case" data-case-filters="{{#each this.filters}} {{this}}{{/each}}">
+      <li class="case" data-case-filters=" design">
         <figure class="case__figure" data-compare>
           <div class="case__stage" data-compare-stage>
             <img class="case__img case__img--before"
-                 src="/assets/img/placeholders/case-{{this.slug}}-before.svg"
-                 alt="{{this.title}} до работы"
+                 src="/assets/img/placeholders/case-1-before.svg"
+                 alt="Проект 1 до работы"
                  width="1000" height="750" loading="lazy">
             <img class="case__img case__img--after case__clip"
                  data-compare-clip
-                 src="/assets/img/placeholders/case-{{this.slug}}-after.svg"
-                 alt="{{this.title}} после работы"
+                 src="/assets/img/placeholders/case-1-after.svg"
+                 alt="Проект 1 после работы"
                  width="1000" height="750" loading="lazy">
 
             <span class="case__tag case__tag--before">До</span>
             <span class="case__tag case__tag--after">После</span>
 
             <button type="button" class="case__handle" data-compare-handle
-                    aria-label="Сравнить до и после: {{this.title}}"
+                    aria-label="Сравнить до и после: Проект 1"
                     aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" role="slider">
               <span></span><span></span>
             </button>
           </div>
 
           <figcaption class="case__caption">
-            <h3 class="case__breed">{{this.title}}</h3>
-            <p class="case__task">{{this.task}}</p>
+            <h3 class="case__breed">Проект 1</h3>
+            <p class="case__task">Короткое описание задачи</p>
             <dl class="case__meta">
-              <div><dt>Объём</dt><dd>{{this.scope}}</dd></div>
-              <div><dt>Срок</dt><dd>{{this.duration}}</dd></div>
-              <div><dt>Специалист</dt><dd>{{this.specialist}}</dd></div>
-              <div><dt>Стоимость</dt><dd>{{this.price}}</dd></div>
+              <div><dt>Объём</dt><dd>5 страниц</dd></div>
+              <div><dt>Срок</dt><dd>2 недели</dd></div>
+              <div><dt>Специалист</dt><dd>Анна И.</dd></div>
+              <div><dt>Стоимость</dt><dd>от 30 000 ₽</dd></div>
             </dl>
           </figcaption>
         </figure>
@@ -63,17 +72,138 @@
           <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
         </a>
       </li>
-      {{/each}}
+      <li class="case" data-case-filters=" development">
+        <figure class="case__figure" data-compare>
+          <div class="case__stage" data-compare-stage>
+            <img class="case__img case__img--before"
+                 src="/assets/img/placeholders/case-2-before.svg"
+                 alt="Проект 2 до работы"
+                 width="1000" height="750" loading="lazy">
+            <img class="case__img case__img--after case__clip"
+                 data-compare-clip
+                 src="/assets/img/placeholders/case-2-after.svg"
+                 alt="Проект 2 после работы"
+                 width="1000" height="750" loading="lazy">
+
+            <span class="case__tag case__tag--before">До</span>
+            <span class="case__tag case__tag--after">После</span>
+
+            <button type="button" class="case__handle" data-compare-handle
+                    aria-label="Сравнить до и после: Проект 2"
+                    aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" role="slider">
+              <span></span><span></span>
+            </button>
+          </div>
+
+          <figcaption class="case__caption">
+            <h3 class="case__breed">Проект 2</h3>
+            <p class="case__task">Короткое описание задачи</p>
+            <dl class="case__meta">
+              <div><dt>Объём</dt><dd>10 страниц</dd></div>
+              <div><dt>Срок</dt><dd>3 недели</dd></div>
+              <div><dt>Специалист</dt><dd>Дмитрий С.</dd></div>
+              <div><dt>Стоимость</dt><dd>от 50 000 ₽</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+
+        <a href="#booking" class="case__cta">
+          Хочу так же
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li class="case" data-case-filters=" support">
+        <figure class="case__figure" data-compare>
+          <div class="case__stage" data-compare-stage>
+            <img class="case__img case__img--before"
+                 src="/assets/img/placeholders/case-3-before.svg"
+                 alt="Проект 3 до работы"
+                 width="1000" height="750" loading="lazy">
+            <img class="case__img case__img--after case__clip"
+                 data-compare-clip
+                 src="/assets/img/placeholders/case-3-after.svg"
+                 alt="Проект 3 после работы"
+                 width="1000" height="750" loading="lazy">
+
+            <span class="case__tag case__tag--before">До</span>
+            <span class="case__tag case__tag--after">После</span>
+
+            <button type="button" class="case__handle" data-compare-handle
+                    aria-label="Сравнить до и после: Проект 3"
+                    aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" role="slider">
+              <span></span><span></span>
+            </button>
+          </div>
+
+          <figcaption class="case__caption">
+            <h3 class="case__breed">Проект 3</h3>
+            <p class="case__task">Короткое описание задачи</p>
+            <dl class="case__meta">
+              <div><dt>Объём</dt><dd>1 сайт</dd></div>
+              <div><dt>Срок</dt><dd>1 месяц</dd></div>
+              <div><dt>Специалист</dt><dd>Елена С.</dd></div>
+              <div><dt>Стоимость</dt><dd>от 20 000 ₽</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+
+        <a href="#booking" class="case__cta">
+          Хочу так же
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </li>
+      <li class="case" data-case-filters=" design development">
+        <figure class="case__figure" data-compare>
+          <div class="case__stage" data-compare-stage>
+            <img class="case__img case__img--before"
+                 src="/assets/img/placeholders/case-4-before.svg"
+                 alt="Проект 4 до работы"
+                 width="1000" height="750" loading="lazy">
+            <img class="case__img case__img--after case__clip"
+                 data-compare-clip
+                 src="/assets/img/placeholders/case-4-after.svg"
+                 alt="Проект 4 после работы"
+                 width="1000" height="750" loading="lazy">
+
+            <span class="case__tag case__tag--before">До</span>
+            <span class="case__tag case__tag--after">После</span>
+
+            <button type="button" class="case__handle" data-compare-handle
+                    aria-label="Сравнить до и после: Проект 4"
+                    aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" role="slider">
+              <span></span><span></span>
+            </button>
+          </div>
+
+          <figcaption class="case__caption">
+            <h3 class="case__breed">Проект 4</h3>
+            <p class="case__task">Короткое описание задачи</p>
+            <dl class="case__meta">
+              <div><dt>Объём</dt><dd>7 страниц</dd></div>
+              <div><dt>Срок</dt><dd>4 недели</dd></div>
+              <div><dt>Специалист</dt><dd>Мария П.</dd></div>
+              <div><dt>Стоимость</dt><dd>от 70 000 ₽</dd></div>
+            </dl>
+          </figcaption>
+        </figure>
+
+        <a href="#booking" class="case__cta">
+          Хочу так же
+          <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </li>
     </ul>
+
+    <p class="portfolio__empty" data-portfolio-empty hidden>Работ по этому фильтру пока нет — посмотрите все работы.</p>
 
     <div class="portfolio__bottom">
       <p class="portfolio__note">
         <i class="fa-solid fa-images" aria-hidden="true"></i>
-        {{portfolioNote}}
+        Замените примеры работ и метаданные на реальные кейсы. Изображения до и после лежат в public/assets/img/placeholders.
       </p>
       <div class="portfolio__bottom-actions">
         <a href="#booking" class="dart-btn dart-btn-primary">Оставить заявку</a>
-        <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-outline">
+        <a href="tel:+74994954905" class="dart-btn dart-btn-outline">
           <i class="fa-solid fa-phone" aria-hidden="true"></i> Спросить по телефону
         </a>
       </div>

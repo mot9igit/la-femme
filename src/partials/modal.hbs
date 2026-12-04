@@ -13,7 +13,7 @@
       </p>
     </div>
 
-    <form class="modal__form" data-modal-form action="{{booking.action}}" method="post" novalidate>
+    <form class="modal__form" data-modal-form action="#" method="post" novalidate>
       <label class="dart-field modal__field">
         <span class="dart-field__label">Ваше имя <span>*</span></span>
         <input type="text" name="name" placeholder="Имя" autocomplete="name" required data-validate="name">
@@ -48,12 +48,14 @@
     </form>
 
     <div class="modal__contacts">
-      {{#each site.phones}}
-      <a href="tel:{{this.href}}" class="modal__contact">
-        <span class="modal__contact-label">{{this.label}}</span>
-        <span class="modal__contact-value">{{this.value}}</span>
+      <a href="tel:+74994954905" class="modal__contact">
+        <span class="modal__contact-label">Очаково</span>
+        <span class="modal__contact-value">+7 (499) 495-49-05</span>
       </a>
-      {{/each}}
+      <a href="tel:+74994605958" class="modal__contact">
+        <span class="modal__contact-label">Чертаново</span>
+        <span class="modal__contact-value">+7 (499) 460-59-58</span>
+      </a>
 
       <span class="modal__contact modal__contact--hours">
         <span class="modal__contact-label">Часы работы</span>
@@ -65,10 +67,10 @@
       <span class="modal__success-icon">
         <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
       </span>
-      <h3 class="modal__success-title">{{booking.success.title}}</h3>
-      <p class="modal__success-text">{{booking.success.text}}</p>
+      <h3 class="modal__success-title">Заявка принята!</h3>
+      <p class="modal__success-text">Перезвоним в течение рабочего дня и подтвердим детали. Если срочно — позвоните нам напрямую.</p>
       <div class="modal__success-actions">
-        <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-primary">Позвонить сейчас</a>
+        <a href="tel:+74994954905" class="dart-btn dart-btn-primary">Позвонить сейчас</a>
         <button type="button" class="dart-btn dart-btn-outline" data-modal-close>Закрыть</button>
       </div>
     </div>

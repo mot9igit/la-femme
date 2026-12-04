@@ -13,40 +13,115 @@
     </div>
 
     <ul class="team__grid">
-      {{#each team}}
       <li class="team-card reveal">
         <div class="team-card__photo">
-          <img src="{{this.photo}}" alt="{{this.alt}}" width="600" height="600" loading="lazy">
-          <span class="team-card__exp">{{this.experience}}</span>
+          <img src="/assets/img/placeholders/team-1.svg" alt="Анна Иванова, руководитель проекта" width="600" height="600" loading="lazy">
+          <span class="team-card__exp">опыт 8 лет</span>
         </div>
         <div class="team-card__body">
-          <h3 class="team-card__name">{{this.name}}</h3>
-          <p class="team-card__role">{{this.role}}</p>
+          <h3 class="team-card__name">Анна Иванова</h3>
+          <p class="team-card__role">Руководитель проекта</p>
           <p class="team-card__method">
             <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
-            {{this.method}}
+            Планирование и сопровождение проекта от идеи до результата.
           </p>
           <ul class="team-card__spec">
-            {{#each this.spec}}
-            <li>{{this}}</li>
-            {{/each}}
+            <li>Стратегия</li>
+            <li>Запуск проектов</li>
           </ul>
           <p class="team-card__cert">
             <i class="fa-solid fa-certificate" aria-hidden="true"></i>
-            {{this.cert}}
+            Профильное образование, 2018
           </p>
           <a href="#booking" class="dart-btn dart-btn-outline dart-btn-small team-card__cta"
-             data-booking-specialist="{{this.name}}">
+             data-booking-specialist="Анна Иванова">
             Выбрать специалиста
           </a>
         </div>
       </li>
-      {{/each}}
+      <li class="team-card reveal">
+        <div class="team-card__photo">
+          <img src="/assets/img/placeholders/team-2.svg" alt="Мария Петрова, ведущий специалист" width="600" height="600" loading="lazy">
+          <span class="team-card__exp">опыт 6 лет</span>
+        </div>
+        <div class="team-card__body">
+          <h3 class="team-card__name">Мария Петрова</h3>
+          <p class="team-card__role">Ведущий специалист</p>
+          <p class="team-card__method">
+            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+            Помогает сформулировать задачу и выбрать подходящее решение.
+          </p>
+          <ul class="team-card__spec">
+            <li>Консультации</li>
+            <li>Аналитика</li>
+          </ul>
+          <p class="team-card__cert">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            Профильное образование, 2020
+          </p>
+          <a href="#booking" class="dart-btn dart-btn-outline dart-btn-small team-card__cta"
+             data-booking-specialist="Мария Петрова">
+            Выбрать специалиста
+          </a>
+        </div>
+      </li>
+      <li class="team-card reveal">
+        <div class="team-card__photo">
+          <img src="/assets/img/placeholders/team-3.svg" alt="Дмитрий Соколов, технический специалист" width="600" height="600" loading="lazy">
+          <span class="team-card__exp">опыт 10 лет</span>
+        </div>
+        <div class="team-card__body">
+          <h3 class="team-card__name">Дмитрий Соколов</h3>
+          <p class="team-card__role">Технический специалист</p>
+          <p class="team-card__method">
+            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+            Отвечает за техническую часть и проверку результата.
+          </p>
+          <ul class="team-card__spec">
+            <li>Реализация</li>
+            <li>Контроль качества</li>
+          </ul>
+          <p class="team-card__cert">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            Сертификат по специальности, 2019
+          </p>
+          <a href="#booking" class="dart-btn dart-btn-outline dart-btn-small team-card__cta"
+             data-booking-specialist="Дмитрий Соколов">
+            Выбрать специалиста
+          </a>
+        </div>
+      </li>
+      <li class="team-card reveal">
+        <div class="team-card__photo">
+          <img src="/assets/img/placeholders/team-4.svg" alt="Елена Смирнова, координатор" width="600" height="600" loading="lazy">
+          <span class="team-card__exp">опыт 5 лет</span>
+        </div>
+        <div class="team-card__body">
+          <h3 class="team-card__name">Елена Смирнова</h3>
+          <p class="team-card__role">Координатор</p>
+          <p class="team-card__method">
+            <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+            Следит за сроками, коммуникацией и оформлением.
+          </p>
+          <ul class="team-card__spec">
+            <li>Поддержка</li>
+            <li>Документы</li>
+          </ul>
+          <p class="team-card__cert">
+            <i class="fa-solid fa-certificate" aria-hidden="true"></i>
+            Профильное образование, 2021
+          </p>
+          <a href="#booking" class="dart-btn dart-btn-outline dart-btn-small team-card__cta"
+             data-booking-specialist="Елена Смирнова">
+            Выбрать специалиста
+          </a>
+        </div>
+      </li>
     </ul>
 
     <p class="team__note">
       <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-      {{teamNote}}
+      Замените имена, роли и описания на реальные данные команды. Фотографии можно заменить в public/assets/img.
     </p>
 
   </div>

@@ -46,7 +46,7 @@
   font-size: 18px;
   transition: transform .2s ease;
 
-  &--wa { background: #25D366; }
+  &--max { background: linear-gradient(135deg, #7B4DFF 0%, #00C2FF 100%); }
 
   &:active { transform: scale(.94); }
 }

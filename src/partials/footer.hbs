@@ -3,40 +3,72 @@
 
     <div class="footer__top">
       <div class="footer__brand">
-        <a href="{{rootHref "#top"}}" class="footer__logo" aria-label="Ля Фамм — на главную">
-          <img src="/assets/img/logo_pink.png" alt="Ля Фамм" width="200" height="91" loading="lazy">
+        <a href="{{rootHref '#top'}}" class="footer__logo" aria-label="Ля Фамм — на главную">
+          <img src="/assets/img/logo.svg" alt="Ля Фамм" width="200" height="91" loading="lazy">
         </a>
 
         <p class="footer__tagline">
           Женская консультация и гинекологическая клиника в Москве
         </p>
 
-        <a href="{{footer.licenseUrl}}" class="footer__license" target="_blank" rel="noopener">
+        <a href="https://lafemme-med.ru/o-klinike/#menu_sertificate" class="footer__license" target="_blank" rel="noopener">
           <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-          {{footer.license}}
+          Лицензия № ЛО-77-01-011503
         </a>
 
         <div class="footer__socials">
-          {{#each footer.socials}}
-          <a href="{{rootHref this.href}}" target="_blank" rel="noopener" aria-label="{{this.label}}">
-            <i class="{{this.icon}}" aria-hidden="true"></i>
+          <a href="https://vk.com/id367971452" target="_blank" rel="noopener" aria-label="ВКонтакте">
+            <i class="fa-brands fa-vk" aria-hidden="true"></i>
           </a>
-          {{/each}}
         </div>
       </div>
 
-      {{#each footer.columns}}
-      <nav class="footer__col" aria-label="{{this.title}}">
-        <h3 class="footer__col-title">{{this.title}}</h3>
+      <nav class="footer__col" aria-label="Услуги">
+        <h3 class="footer__col-title">Услуги</h3>
         <ul class="footer__list">
-          {{#each this.links}}
           <li>
-            <a href="{{rootHref this.href}}"{{#if this.external}} target="_blank" rel="noopener"{{/if}}>{{this.label}}</a>
+            <a href="{{rootHref '#services'}}">Контурная интимная пластика</a>
           </li>
-          {{/each}}
+          <li>
+            <a href="/pages/services/labioplastica.html">Лабиопластика</a>
+          </li>
+          <li>
+            <a href="{{rootHref '#services'}}">Прерывание беременности (аборт)</a>
+          </li>
+          <li>
+            <a href="{{rootHref '#services'}}">Интимное омоложение</a>
+          </li>
+          <li>
+            <a href="{{rootHref '#services'}}">Лечение недержания мочи лазером CO2</a>
+          </li>
+          <li>
+            <a href="{{rootHref '#services'}}">Лечение бартолиновой железы</a>
+          </li>
         </ul>
       </nav>
-      {{/each}}
+      <nav class="footer__col" aria-label="Информация">
+        <h3 class="footer__col-title">Информация</h3>
+        <ul class="footer__list">
+          <li>
+            <a href="{{rootHref '#reviews'}}">Отзывы</a>
+          </li>
+          <li>
+            <a href="{{rootHref '#contacts'}}">Контакты</a>
+          </li>
+          <li>
+            <a href="{{rootHref '#benefits'}}">О клинике</a>
+          </li>
+          <li>
+            <a href="{{rootHref '#faq'}}">Статьи</a>
+          </li>
+          <li>
+            <a href="https://lafemme-med.ru/terms" target="_blank" rel="noopener">Политика конфиденциальности</a>
+          </li>
+          <li>
+            <a href="https://lafemme-med.ru/legacy" target="_blank" rel="noopener">Политика обработки персональных данных</a>
+          </li>
+        </ul>
+      </nav>
 
       <div class="footer__col footer__col--contacts">
         <h3 class="footer__col-title">Контакты</h3>
@@ -52,21 +84,27 @@
         </p>
 
         <div class="footer__clinics">
-          {{#each footer.clinics}}
           <div class="footer__clinic">
-            <span class="footer__clinic-name">{{this.name}} · {{this.metro}}</span>
-            <a href="tel:{{this.phoneHref}}" class="footer__clinic-phone">{{this.phone}}</a>
+            <span class="footer__clinic-name">Очаково · м. Озерная, МЦД-4 Очаково</span>
+            <a href="tel:+74994954905" class="footer__clinic-phone">+7 (499) 495-49-05</a>
             <span class="footer__clinic-address">
               <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-              {{this.address}}
+              г. Москва, ул. Б. Очаковская, д. 30
             </span>
           </div>
-          {{/each}}
+          <div class="footer__clinic">
+            <span class="footer__clinic-name">Чертаново · м. Пражская</span>
+            <a href="tel:+74994605958" class="footer__clinic-phone">+7 (499) 460-59-58</a>
+            <span class="footer__clinic-address">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              г. Москва, ул. Чертановская, д. 43, кор. 5
+            </span>
+          </div>
         </div>
 
-        <a href="mailto:{{site.email}}" class="footer__email">
+        <a href="mailto:info@lafemme-med.ru" class="footer__email">
           <i class="fa-regular fa-envelope" aria-hidden="true"></i>
-          {{site.email}}
+          info@lafemme-med.ru
         </a>
       </div>
     </div>
@@ -75,17 +113,19 @@
       <div class="footer__requisites">
         <h3 class="footer__bottom-title">Реквизиты</h3>
         <div class="footer__entities">
-          {{#each footer.legalEntities}}
           <p class="footer__entity">
-            <strong>{{this.name}}</strong>
-            <span>ИНН {{this.inn}} · ОГРН {{this.ogrn}}</span>
+            <strong>ООО «Кристалл»</strong>
+            <span>ИНН 7734426814 · ОГРН 1197746403942</span>
           </p>
-          {{/each}}
+          <p class="footer__entity">
+            <strong>ООО «Ля Фамм, Женская Консультация»</strong>
+            <span>ИНН 7729468625 · ОГРН 1157746679243</span>
+          </p>
         </div>
       </div>
 
       <div class="footer__meta">
-        <p class="footer__note">{{footer.copyright}} · {{footer.disclaimer}}</p>
+        <p class="footer__note">Copyright © 2015–2026 «La Femme». · Имеются противопоказания, проконсультируйтесь с врачом.</p>
       </div>
     </div>
 

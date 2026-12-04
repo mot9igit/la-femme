@@ -5,38 +5,51 @@
       <div class="booking__left">
         <span class="section__eyebrow booking__eyebrow">
           <span class="booking__dot" aria-hidden="true"></span>
-          {{booking.eyebrow}}
+          Свободные слоты на этой неделе
         </span>
-        <h2 class="booking__title">{{booking.title}}</h2>
-        <p class="booking__text">{{booking.text}}</p>
+        <h2 class="booking__title">Оставьте заявку</h2>
+        <p class="booking__text">Перезвоним в течение рабочего дня, уточним детали и предложим удобное время.</p>
 
         <ul class="booking__perks">
-          {{#each booking.perks}}
           <li>
-            <i class="{{this.icon}}" aria-hidden="true"></i>
-            <span>{{this.text}}</span>
+            <i class="fa-solid fa-clock" aria-hidden="true"></i>
+            <span>Ответим в течение рабочего дня</span>
           </li>
-          {{/each}}
+          <li>
+            <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+            <span>Подберём удобное время</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+            <span>Подключим профильного специалиста</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+            <span>Согласуем состав работ и сроки</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+            <span>Работаем по договору</span>
+          </li>
         </ul>
 
         <div class="booking__alt">
           <span class="booking__alt-label">Не хотите заполнять форму?</span>
           <div class="booking__alt-actions">
-            <a href="tel:{{site.phoneHref}}" class="booking__alt-phone">
-              <i class="fa-solid fa-phone" aria-hidden="true"></i> {{site.phone}}
+            <a href="tel:+74994954905" class="booking__alt-phone">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> +7 (499) 495-49-05
             </a>
-            <a href="{{site.whatsapp}}" class="booking__alt-msg booking__alt-msg--wa" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
-              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-            </a>
-            <a href="{{site.telegram}}" class="booking__alt-msg booking__alt-msg--tg" target="_blank" rel="noopener" aria-label="Написать в Telegram">
-              <i class="fa-brands fa-telegram" aria-hidden="true"></i>
+            <a href="https://max.ru/lafemme" class="booking__alt-msg booking__alt-msg--max" target="_blank" rel="noopener" aria-label="Написать в MAX">
+              <svg class="max-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85" clip-rule="evenodd"></path>
+              </svg>
             </a>
           </div>
         </div>
       </div>
 
       <div class="booking__right">
-        <form class="booking__form" data-booking-form action="{{booking.action}}" method="post" novalidate>
+        <form class="booking__form" data-booking-form action="#" method="post" novalidate>
           <div class="booking__form-row">
             <label class="dart-field booking__field">
               <span class="dart-field__label">Как к вам обращаться <span>*</span></span>
@@ -55,9 +68,11 @@
             <label class="dart-field booking__field">
               <span class="dart-field__label">Услуга</span>
               <select name="service" data-booking-service-select>
-                {{#each booking.serviceOptions}}
-                <option value="{{this}}">{{this}}</option>
-                {{/each}}
+                <option value="Не выбрано — нужна консультация">Не выбрано — нужна консультация</option>
+                <option value="Консультация">Консультация</option>
+                <option value="Базовый пакет">Базовый пакет</option>
+                <option value="Расширенный пакет">Расширенный пакет</option>
+                <option value="Индивидуальный проект">Индивидуальный проект</option>
               </select>
             </label>
 
@@ -65,9 +80,10 @@
               <span class="dart-field__label">Специалист</span>
               <select name="specialist" data-booking-specialist-select>
                 <option value="">Любой свободный специалист</option>
-                {{#each team}}
-                <option value="{{this.name}}">{{this.name}} — {{this.role}}</option>
-                {{/each}}
+                <option value="Анна Иванова">Анна Иванова — Руководитель проекта</option>
+                <option value="Мария Петрова">Мария Петрова — Ведущий специалист</option>
+                <option value="Дмитрий Соколов">Дмитрий Соколов — Технический специалист</option>
+                <option value="Елена Смирнова">Елена Смирнова — Координатор</option>
               </select>
             </label>
           </div>
@@ -82,9 +98,10 @@
             <label class="dart-field booking__field">
               <span class="dart-field__label">Удобное время</span>
               <select name="time">
-                {{#each booking.timeOptions}}
-                <option value="{{this}}">{{this}}</option>
-                {{/each}}
+                <option value="Не важно — подберём свободное время">Не важно — подберём свободное время</option>
+                <option value="Утро 10:00–12:00">Утро 10:00–12:00</option>
+                <option value="День 12:00–16:00">День 12:00–16:00</option>
+                <option value="Вечер 16:00–20:00">Вечер 16:00–20:00</option>
               </select>
             </label>
           </div>
@@ -96,7 +113,7 @@
 
           <label class="dart-consent booking__consent">
             <input type="checkbox" name="consent" required data-validate="consent">
-            <span>{{booking.consent}}</span>
+            <span>Согласен на обработку персональных данных и получение ответа по заявке.</span>
           </label>
 
           <button type="submit" class="dart-btn dart-btn-primary dart-btn-large dart-btn-block booking__submit">
@@ -111,12 +128,15 @@
 
           <div class="booking__success" data-form-success data-booking-success hidden>
             <span class="booking__success-icon"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></span>
-            <h3 class="booking__success-title">{{booking.success.title}}</h3>
-            <p class="booking__success-text">{{booking.success.text}}</p>
+            <h3 class="booking__success-title">Заявка принята!</h3>
+            <p class="booking__success-text">Перезвоним в течение рабочего дня и подтвердим детали. Если срочно — позвоните нам напрямую.</p>
             <div class="booking__success-actions">
-              <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-primary">Позвонить сейчас</a>
-              <a href="{{site.whatsapp}}" class="dart-btn dart-btn-whatsapp" target="_blank" rel="noopener">
-                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp
+              <a href="tel:+74994954905" class="dart-btn dart-btn-primary">Позвонить сейчас</a>
+              <a href="https://max.ru/lafemme" class="dart-btn dart-btn-max" target="_blank" rel="noopener">
+                <svg class="max-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85" clip-rule="evenodd"></path>
+              </svg>
+ MAX
               </a>
             </div>
           </div>

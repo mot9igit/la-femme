@@ -10,6 +10,6 @@
 </radialGradient>
 </defs>
 <rect width="1440" height="900" fill="url(#bg99)"/>
-<circle cx="1150" cy="180" r="320" fill="#E9A7C4" opacity=".18"/>
+<circle cx="1150" cy="180" r="320" fill="#F2A1BC" opacity=".18"/>
 <circle cx="240" cy="760" r="280" fill="#87E7EA" opacity=".22"/>
-<circle cx="820" cy="820" r="180" fill="#E9A7C4" opacity=".12"/></svg>
+<circle cx="820" cy="820" r="180" fill="#F2A1BC" opacity=".12"/></svg>

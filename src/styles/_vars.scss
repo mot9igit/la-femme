@@ -1,6 +1,6 @@
 // ============================================================
 //  Design tokens
-//  Палитра: mint #87E7EA, lilac #E9A7C4.
+//  Палитра: mint #87E7EA, accent pink #E20050.
 //  Контрастные варианты используются для текста и CTA (WCAG AA).
 // ============================================================
 
@@ -49,6 +49,7 @@ $radius:     20px;
 $radius-lg:  28px;
 $radius-xl:  40px;
 $radius-pill: 100px;
+$radius-btn:  12px;
 
 $shadow-sm: 0 2px 8px rgba(23, 20, 31, 0.05);
 $shadow:    0 10px 30px rgba(23, 20, 31, 0.07);
@@ -57,18 +58,18 @@ $shadow-lg: 0 24px 60px rgba(23, 20, 31, 0.12);
 :root {
   // бренд
   --brand-mint:   #87E7EA;
-  --brand-lilac:  #E9A7C4;
+  --brand-lilac:  #F2A1BC;
   --brand-mint-soft:  #E7FAFB;
-  --brand-lilac-soft: #FBEAF2;
+  --brand-lilac-soft: #FFEAF2;
 
   // рабочие (контрастные) цвета
-  --primary-color: #C63678;
-  --primary-hover: #A82A61;
-  --primary-soft:  #FBEAF2;
+  --primary-color: #E20050;
+  --primary-hover: #C10044;
+  --primary-soft:  #FFEAF2;
   --secondary-color: #0F766E; // teal-700 — акценты, цифры
   --secondary-soft:  #E7FAFB;
 
-  --cta-gradient: linear-gradient(135deg, #C63678 0%, #D24584 55%, #E15C94 100%);
+  --cta-gradient: linear-gradient(135deg, #E20050 0%, #E8326A 55%, #F05B87 100%);
 
   // текст / поверхности
   --primary-bg: #17141F;

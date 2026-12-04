@@ -6,8 +6,8 @@
         <div class="doctor__photo-frame">
           <img
             class="doctor__photo"
-            src="{{doctor.photo}}"
-            alt="{{doctor.photoAlt}}"
+            src="/assets/img/doctors/ahundova.jpg"
+            alt="Ахундова Сабина Сергеевна — оперирующий гинеколог, врач УЗИ"
             width="1024"
             height="1024"
             loading="lazy"
@@ -15,41 +15,48 @@
           >
           <span class="doctor__badge">
             <i class="fa-solid fa-award" aria-hidden="true"></i>
-            {{doctor.experience}}
+            22 года стажа
           </span>
         </div>
       </div>
 
       <div class="doctor__content reveal">
-        <span class="section__eyebrow">{{doctor.eyebrow}}</span>
-        <h2 id="doctor-title">{{doctor.name}}</h2>
+        <span class="section__eyebrow">О враче</span>
+        <h2 id="doctor-title">Ахундова Сабина Сергеевна</h2>
 
         <p class="doctor__role">
           <i class="fa-solid fa-user-doctor" aria-hidden="true"></i>
-          {{doctor.role}}
+          Оперирующий гинеколог, врач УЗИ
         </p>
 
-        <p class="doctor__lead">{{doctor.lead}}</p>
+        <p class="doctor__lead">Ведущий специалист по лабиопластике и интимной пластике</p>
 
         <ul class="doctor__stats" aria-label="Ключевые факты о враче">
-          {{#each doctor.stats}}
           <li class="doctor__stat">
-            <strong>{{this.value}}</strong>
-            <span>{{this.label}}</span>
+            <strong>22</strong>
+            <span>года стажа</span>
           </li>
-          {{/each}}
+          <li class="doctor__stat">
+            <strong>5 000+</strong>
+            <span>операций</span>
+          </li>
+          <li class="doctor__stat">
+            <strong>2</strong>
+            <span>клиники в Москве</span>
+          </li>
         </ul>
 
-        <p class="doctor__method">{{doctor.method}}</p>
+        <p class="doctor__method">Авторская методика выполнения лабиопластики и интимной пластики основана на 22-летнем практическом опыте, большом количестве выполняемых операций, постоянном обучении и обмене опытом с ведущими клиниками Германии и Израиля.</p>
 
         <div class="doctor__tech">
-          <h3 class="doctor__tech-title">{{doctor.techTitle}}</h3>
+          <h3 class="doctor__tech-title">Современные технологии</h3>
           <ul class="doctor__tech-list">
-            {{#each doctor.tech}}
-            <li>{{this}}</li>
-            {{/each}}
+            <li>Коагуляция</li>
+            <li>Лазер</li>
+            <li>Нитевой лифтинг</li>
+            <li>Филлеры</li>
           </ul>
-          <p class="doctor__tech-note">{{doctor.techNote}}</p>
+          <p class="doctor__tech-note">Это позволяет добиваться деликатного, эстетичного и предсказуемого результата.</p>
         </div>
 
         <div class="doctor__actions">
@@ -57,11 +64,11 @@
             type="button"
             class="dart-btn dart-btn-primary"
             data-modal-open
-            data-modal-message="{{doctor.cta.message}}"
+            data-modal-message="Хочу записаться на консультацию к Ахундовой Сабине Сергеевне."
           >
-            {{doctor.cta.label}}
+            Записаться на консультацию
           </button>
-          <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-outline">
+          <a href="tel:+74994954905" class="dart-btn dart-btn-outline">
             <i class="fa-solid fa-phone" aria-hidden="true"></i>
             Позвонить
           </a>

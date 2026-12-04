@@ -17,52 +17,177 @@
     </div>
 
     <ul class="services__grid">
-      {{#each services}}
-      <li class="service-card{{#if this.popular}} service-card--popular{{/if}} reveal">
-        {{#if this.popular}}
+      <li class="service-card service-card--popular reveal">
         <span class="service-card__badge">
           <i class="fa-solid fa-fire" aria-hidden="true"></i> Чаще всего выбирают
         </span>
-        {{/if}}
 
         <div class="service-card__top">
-          <span class="service-card__icon"><i class="{{this.icon}}" aria-hidden="true"></i></span>
+          <span class="service-card__icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
           <div class="service-card__head">
-            <h3 class="service-card__title">{{this.title}}</h3>
+            <h3 class="service-card__title">Консультация</h3>
             <span class="service-card__duration">
               <i class="fa-regular fa-clock" aria-hidden="true"></i>
-              {{this.duration}}
+              30–60 мин
             </span>
           </div>
         </div>
 
-        <p class="service-card__text">{{this.text}}</p>
+        <p class="service-card__text">Коротко опишите, что входит в услугу и какой результат получает клиент.</p>
 
         <div class="service-card__price">
           <span class="service-card__price-label">от</span>
-          <span class="service-card__price-value">{{money this.price}}</span>
+          <span class="service-card__price-value">1 000 ₽</span>
         </div>
 
         <ul class="service-card__prices">
-          {{#each this.prices}}
           <li>
-            <span class="service-card__size">{{tierAt @index}}</span>
-            <span class="service-card__sum">{{money this}}</span>
+            <span class="service-card__size">Базовый</span>
+            <span class="service-card__sum">1 000 ₽</span>
           </li>
-          {{/each}}
+          <li>
+            <span class="service-card__size">Стандарт</span>
+            <span class="service-card__sum">1 500 ₽</span>
+          </li>
+          <li>
+            <span class="service-card__size">Премиум</span>
+            <span class="service-card__sum">2 000 ₽</span>
+          </li>
         </ul>
 
         <a href="#booking" class="dart-btn dart-btn-secondary service-card__cta"
-           data-booking-service="{{this.title}}">
+           data-booking-service="Консультация">
           Оставить заявку
         </a>
       </li>
-      {{/each}}
+      <li class="service-card reveal">
+
+        <div class="service-card__top">
+          <span class="service-card__icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+          <div class="service-card__head">
+            <h3 class="service-card__title">Базовый пакет</h3>
+            <span class="service-card__duration">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              1–2 дня
+            </span>
+          </div>
+        </div>
+
+        <p class="service-card__text">Перечислите состав пакета и основную ценность для клиента.</p>
+
+        <div class="service-card__price">
+          <span class="service-card__price-label">от</span>
+          <span class="service-card__price-value">2 000 ₽</span>
+        </div>
+
+        <ul class="service-card__prices">
+          <li>
+            <span class="service-card__size">Базовый</span>
+            <span class="service-card__sum">2 000 ₽</span>
+          </li>
+          <li>
+            <span class="service-card__size">Стандарт</span>
+            <span class="service-card__sum">3 000 ₽</span>
+          </li>
+          <li>
+            <span class="service-card__size">Премиум</span>
+            <span class="service-card__sum">4 500 ₽</span>
+          </li>
+        </ul>
+
+        <a href="#booking" class="dart-btn dart-btn-secondary service-card__cta"
+           data-booking-service="Базовый пакет">
+          Оставить заявку
+        </a>
+      </li>
+      <li class="service-card service-card--popular reveal">
+        <span class="service-card__badge">
+          <i class="fa-solid fa-fire" aria-hidden="true"></i> Чаще всего выбирают
+        </span>
+
+        <div class="service-card__top">
+          <span class="service-card__icon"><i class="fa-solid fa-gem" aria-hidden="true"></i></span>
+          <div class="service-card__head">
+            <h3 class="service-card__title">Расширенный пакет</h3>
+            <span class="service-card__duration">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              3–5 дней
+            </span>
+          </div>
+        </div>
+
+        <p class="service-card__text">Опишите, чем этот вариант отличается от базового и кому он подойдёт.</p>
+
+        <div class="service-card__price">
+          <span class="service-card__price-label">от</span>
+          <span class="service-card__price-value">3 500 ₽</span>
+        </div>
+
+        <ul class="service-card__prices">
+          <li>
+            <span class="service-card__size">Базовый</span>
+            <span class="service-card__sum">3 500 ₽</span>
+          </li>
+          <li>
+            <span class="service-card__size">Стандарт</span>
+            <span class="service-card__sum">5 000 ₽</span>
+          </li>
+          <li>
+            <span class="service-card__size">Премиум</span>
+            <span class="service-card__sum">7 000 ₽</span>
+          </li>
+        </ul>
+
+        <a href="#booking" class="dart-btn dart-btn-secondary service-card__cta"
+           data-booking-service="Расширенный пакет">
+          Оставить заявку
+        </a>
+      </li>
+      <li class="service-card reveal">
+
+        <div class="service-card__top">
+          <span class="service-card__icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+          <div class="service-card__head">
+            <h3 class="service-card__title">Индивидуальный проект</h3>
+            <span class="service-card__duration">
+              <i class="fa-regular fa-clock" aria-hidden="true"></i>
+              по задаче
+            </span>
+          </div>
+        </div>
+
+        <p class="service-card__text">Расскажите про гибкие условия, персональный подход и оценку задачи.</p>
+
+        <div class="service-card__price">
+          <span class="service-card__price-label">от</span>
+          <span class="service-card__price-value">5 000 ₽</span>
+        </div>
+
+        <ul class="service-card__prices">
+          <li>
+            <span class="service-card__size">Базовый</span>
+            <span class="service-card__sum">5 000 ₽</span>
+          </li>
+          <li>
+            <span class="service-card__size">Стандарт</span>
+            <span class="service-card__sum">8 000 ₽</span>
+          </li>
+          <li>
+            <span class="service-card__size">Премиум</span>
+            <span class="service-card__sum">12 000 ₽</span>
+          </li>
+        </ul>
+
+        <a href="#booking" class="dart-btn dart-btn-secondary service-card__cta"
+           data-booking-service="Индивидуальный проект">
+          Оставить заявку
+        </a>
+      </li>
     </ul>
 
     <p class="services__note">
       <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-      {{serviceNote}}
+      Цены указаны для примера. Итоговую стоимость специалист называет после обсуждения задачи и объёма работ.
     </p>
 
     <div class="services__bottom">
@@ -74,8 +199,11 @@
         </p>
       </div>
       <div class="services__bottom-actions">
-        <a href="{{site.whatsapp}}" class="dart-btn dart-btn-whatsapp" target="_blank" rel="noopener">
-          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Спросить в WhatsApp
+        <a href="https://max.ru/lafemme" class="dart-btn dart-btn-max" target="_blank" rel="noopener">
+          <svg class="max-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+          <path fill="currentColor" fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85" clip-rule="evenodd"></path>
+        </svg>
+ Спросить в MAX
         </a>
         <a href="#booking" class="dart-btn dart-btn-outline">Оставить заявку</a>
       </div>

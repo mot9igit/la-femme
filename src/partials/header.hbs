@@ -4,18 +4,20 @@
     <div class="header__top">
       <div class="dart-container header__top-inner">
 
-        <a href="{{rootHref "#top"}}" class="header__logo" aria-label="Ля Фамм — на главную">
-          <img src="/assets/img/logo_pink.png" alt="Ля Фамм" width="200" height="91" fetchpriority="high">
+        <a href="{{rootHref '#top'}}" class="header__logo" aria-label="Ля Фамм — на главную">
+          <img src="/assets/img/logo.svg" alt="Ля Фамм" width="200" height="91" fetchpriority="high">
         </a>
 
         <div class="header__info">
           <div class="header__phones" aria-label="Телефоны клиники">
-            {{#each site.phones}}
-            <a href="tel:{{this.href}}" class="header__phone">
-              <span class="header__phone-label">{{this.label}}</span>
-              <span class="header__phone-value">{{this.value}}</span>
+            <a href="tel:+74994954905" class="header__phone">
+              <span class="header__phone-label">Очаково</span>
+              <span class="header__phone-value">+7 (499) 495-49-05</span>
             </a>
-            {{/each}}
+            <a href="tel:+74994605958" class="header__phone">
+              <span class="header__phone-label">Чертаново</span>
+              <span class="header__phone-value">+7 (499) 460-59-58</span>
+            </a>
           </div>
 
           <div class="header__hours">
@@ -27,6 +29,10 @@
             <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
             Запись на прием
           </button>
+
+          <a href="tel:+74994954905" class="header__tel" aria-label="Позвонить +7 (499) 495-49-05">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          </a>
 
           <button type="button" class="header__burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu" data-burger>
             <span></span><span></span><span></span>
@@ -40,39 +46,169 @@
       <div class="dart-container header__nav-inner">
         <nav class="header-nav" aria-label="Основная навигация">
           <ul class="header-nav__list">
-            {{#each nav}}
-            <li class="header-nav__item{{#if this.children}} header-nav__item--has-children{{/if}}">
-              <a href="{{rootHref this.href}}" data-nav-link{{#if this.static}} data-nav-static{{/if}}>
-                {{this.label}}
-                {{#if this.children}}
+            <li class="header-nav__item header-nav__item--has-children">
+              <a href="{{rootHref '#services'}}" data-nav-link>
+                Услуги
                 <i class="fa-solid fa-chevron-down header-nav__caret" aria-hidden="true"></i>
-                {{/if}}
               </a>
 
-              {{#if this.children}}
               <ul class="header-nav__dropdown">
-                {{#each this.children}}
-                <li class="header-nav__child{{#if this.children}} header-nav__child--has-children{{/if}}">
-                  <a href="{{rootHref this.href}}">
-                    <span>{{this.label}}</span>
-                    {{#if this.children}}
-                    <i class="fa-solid fa-chevron-right header-nav__arrow" aria-hidden="true"></i>
-                    {{/if}}
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Запись к гинекологу</span>
                   </a>
 
-                  {{#if this.children}}
-                  <ul class="header-nav__submenu">
-                    {{#each this.children}}
-                    <li><a href="{{rootHref this.href}}">{{this.label}}</a></li>
-                    {{/each}}
-                  </ul>
-                  {{/if}}
                 </li>
-                {{/each}}
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Анализы и лабораторные исследования</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Ведение беременности</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Обменная карта</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child header-nav__child--has-children">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Прерывание беременности (аборт)</span>
+                    <i class="fa-solid fa-chevron-right header-nav__arrow" aria-hidden="true"></i>
+                  </a>
+
+                  <ul class="header-nav__submenu">
+                    <li><a href="{{rootHref '#services'}}">Медикаментозный аборт</a></li>
+                    <li><a href="{{rootHref '#services'}}">Вакуумный аборт</a></li>
+                    <li><a href="{{rootHref '#services'}}">Хирургический аборт</a></li>
+                  </ul>
+                </li>
+                <li class="header-nav__child header-nav__child--has-children">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Интимная пластика</span>
+                    <i class="fa-solid fa-chevron-right header-nav__arrow" aria-hidden="true"></i>
+                  </a>
+
+                  <ul class="header-nav__submenu">
+                    <li><a href="{{rootHref '#services'}}">Контурная интимная пластика</a></li>
+                    <li><a href="{{rootHref '#services'}}">Увеличение точки G</a></li>
+                    <li><a href="/pages/services/labioplastica.html">Лабиопластика</a></li>
+                    <li><a href="{{rootHref '#services'}}">Пластика задней стенки влагалища</a></li>
+                    <li><a href="{{rootHref '#services'}}">Плазмолифтинг в гинекологии</a></li>
+                  </ul>
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Интимное омоложение</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Лечение недержания мочи лазером CO2</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Лазерное интимное отбеливание</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Лечение бартолиновой железы</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Лазерная эпиляция</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child header-nav__child--has-children">
+                  <a href="{{rootHref '#services'}}">
+                    <span>УЗИ</span>
+                    <i class="fa-solid fa-chevron-right header-nav__arrow" aria-hidden="true"></i>
+                  </a>
+
+                  <ul class="header-nav__submenu">
+                    <li><a href="{{rootHref '#services'}}">УЗИ молочных желез</a></li>
+                    <li><a href="{{rootHref '#services'}}">УЗИ органов брюшной полости</a></li>
+                    <li><a href="{{rootHref '#services'}}">УЗИ по беременности</a></li>
+                    <li><a href="{{rootHref '#services'}}">УЗИ почек</a></li>
+                    <li><a href="{{rootHref '#services'}}">УЗИ органов малого таза</a></li>
+                  </ul>
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Гидросонография</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Кардиотокография (КТГ)</span>
+                  </a>
+
+                </li>
+                <li class="header-nav__child">
+                  <a href="{{rootHref '#services'}}">
+                    <span>Купить Ворд-катетер</span>
+                  </a>
+
+                </li>
               </ul>
-              {{/if}}
             </li>
-            {{/each}}
+            <li class="header-nav__item">
+              <a href="{{rootHref '#services'}}" data-nav-link data-nav-static>
+                Цены
+              </a>
+
+            </li>
+            <li class="header-nav__item">
+              <a href="{{rootHref '#team'}}" data-nav-link>
+                Врачи
+              </a>
+
+            </li>
+            <li class="header-nav__item">
+              <a href="{{rootHref '#reviews'}}" data-nav-link>
+                Отзывы
+              </a>
+
+            </li>
+            <li class="header-nav__item">
+              <a href="{{rootHref '#special'}}" data-nav-link>
+                Акции
+              </a>
+
+            </li>
+            <li class="header-nav__item">
+              <a href="{{rootHref '#benefits'}}" data-nav-link>
+                О клинике
+              </a>
+
+            </li>
+            <li class="header-nav__item">
+              <a href="{{rootHref '#faq'}}" data-nav-link>
+                Статьи
+              </a>
+
+            </li>
+            <li class="header-nav__item">
+              <a href="{{rootHref '#contacts'}}" data-nav-link>
+                Контакты
+              </a>
+
+            </li>
           </ul>
         </nav>
       </div>
@@ -82,48 +218,85 @@
 
   <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
     <nav class="mobile-menu__nav" aria-label="Мобильная навигация">
-      {{#each nav}}
-        {{#if this.children}}
         <details class="mobile-menu__group">
           <summary>
-            <span>{{this.label}}</span>
+            <span>Услуги</span>
             <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
           </summary>
           <div class="mobile-menu__sub">
-            <a href="{{rootHref this.href}}">{{this.label}}</a>
-            {{#each this.children}}
-              {{#if this.children}}
+            <a href="{{rootHref '#services'}}">Услуги</a>
+              <a href="{{rootHref '#services'}}">Запись к гинекологу</a>
+              <a href="{{rootHref '#services'}}">Анализы и лабораторные исследования</a>
+              <a href="{{rootHref '#services'}}">Ведение беременности</a>
+              <a href="{{rootHref '#services'}}">Обменная карта</a>
               <details class="mobile-menu__group mobile-menu__group--nested">
                 <summary>
-                  <span>{{this.label}}</span>
+                  <span>Прерывание беременности (аборт)</span>
                   <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
                 </summary>
                 <div class="mobile-menu__sub">
-                  <a href="{{rootHref this.href}}">{{this.label}}</a>
-                  {{#each this.children}}
-                  <a href="{{rootHref this.href}}">{{this.label}}</a>
-                  {{/each}}
+                  <a href="{{rootHref '#services'}}">Прерывание беременности (аборт)</a>
+                  <a href="{{rootHref '#services'}}">Медикаментозный аборт</a>
+                  <a href="{{rootHref '#services'}}">Вакуумный аборт</a>
+                  <a href="{{rootHref '#services'}}">Хирургический аборт</a>
                 </div>
               </details>
-              {{else}}
-              <a href="{{rootHref this.href}}">{{this.label}}</a>
-              {{/if}}
-            {{/each}}
+              <details class="mobile-menu__group mobile-menu__group--nested">
+                <summary>
+                  <span>Интимная пластика</span>
+                  <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </summary>
+                <div class="mobile-menu__sub">
+                  <a href="{{rootHref '#services'}}">Интимная пластика</a>
+                  <a href="{{rootHref '#services'}}">Контурная интимная пластика</a>
+                  <a href="{{rootHref '#services'}}">Увеличение точки G</a>
+                  <a href="/pages/services/labioplastica.html">Лабиопластика</a>
+                  <a href="{{rootHref '#services'}}">Пластика задней стенки влагалища</a>
+                  <a href="{{rootHref '#services'}}">Плазмолифтинг в гинекологии</a>
+                </div>
+              </details>
+              <a href="{{rootHref '#services'}}">Интимное омоложение</a>
+              <a href="{{rootHref '#services'}}">Лечение недержания мочи лазером CO2</a>
+              <a href="{{rootHref '#services'}}">Лазерное интимное отбеливание</a>
+              <a href="{{rootHref '#services'}}">Лечение бартолиновой железы</a>
+              <a href="{{rootHref '#services'}}">Лазерная эпиляция</a>
+              <details class="mobile-menu__group mobile-menu__group--nested">
+                <summary>
+                  <span>УЗИ</span>
+                  <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                </summary>
+                <div class="mobile-menu__sub">
+                  <a href="{{rootHref '#services'}}">УЗИ</a>
+                  <a href="{{rootHref '#services'}}">УЗИ молочных желез</a>
+                  <a href="{{rootHref '#services'}}">УЗИ органов брюшной полости</a>
+                  <a href="{{rootHref '#services'}}">УЗИ по беременности</a>
+                  <a href="{{rootHref '#services'}}">УЗИ почек</a>
+                  <a href="{{rootHref '#services'}}">УЗИ органов малого таза</a>
+                </div>
+              </details>
+              <a href="{{rootHref '#services'}}">Гидросонография</a>
+              <a href="{{rootHref '#services'}}">Кардиотокография (КТГ)</a>
+              <a href="{{rootHref '#services'}}">Купить Ворд-катетер</a>
           </div>
         </details>
-        {{else}}
-        <a href="{{rootHref this.href}}">{{this.label}}</a>
-        {{/if}}
-      {{/each}}
+        <a href="{{rootHref '#services'}}">Цены</a>
+        <a href="{{rootHref '#team'}}">Врачи</a>
+        <a href="{{rootHref '#reviews'}}">Отзывы</a>
+        <a href="{{rootHref '#special'}}">Акции</a>
+        <a href="{{rootHref '#benefits'}}">О клинике</a>
+        <a href="{{rootHref '#faq'}}">Статьи</a>
+        <a href="{{rootHref '#contacts'}}">Контакты</a>
     </nav>
 
     <div class="mobile-menu__phones">
-      {{#each site.phones}}
-      <a href="tel:{{this.href}}" class="mobile-menu__phone">
-        <span class="mobile-menu__phone-label">{{this.label}}</span>
-        <span class="mobile-menu__phone-value">{{this.value}}</span>
+      <a href="tel:+74994954905" class="mobile-menu__phone">
+        <span class="mobile-menu__phone-label">Очаково</span>
+        <span class="mobile-menu__phone-value">+7 (499) 495-49-05</span>
       </a>
-      {{/each}}
+      <a href="tel:+74994605958" class="mobile-menu__phone">
+        <span class="mobile-menu__phone-label">Чертаново</span>
+        <span class="mobile-menu__phone-value">+7 (499) 460-59-58</span>
+      </a>
     </div>
 
     <div class="mobile-menu__actions">

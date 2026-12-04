@@ -10,5 +10,5 @@
 </radialGradient>
 </defs>
 <rect width="240" height="240" fill="url(#bg62)"/>
-<circle cx="120" cy="104" r="44" fill="#C63678" opacity=".28"/>
-<rect x="54" y="158" width="132" height="26" rx="13" fill="#C63678" opacity=".2"/></svg>
+<circle cx="120" cy="104" r="44" fill="#E20050" opacity=".28"/>
+<rect x="54" y="158" width="132" height="26" rx="13" fill="#E20050" opacity=".2"/></svg>

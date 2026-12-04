@@ -51,6 +51,7 @@
   border-radius: $radius;
   background: var(--white);
   box-shadow: $shadow-sm;
+  column-gap: 16px;
   transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
 
   &:hover {
@@ -120,7 +121,7 @@
   padding-top: 16px;
   border-top: 1px solid var(--border);
   font-style: normal;
-  font-size: 17px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.5;
 
@@ -261,7 +262,7 @@
   display: block;
   margin-top: 5px;
   color: var(--text);
-  font-size: 17px;
+  font-size: 14px;
   font-weight: 600;
   line-height: 1.35;
   transition: color .2s ease;
@@ -285,6 +286,12 @@
 
   @media (min-width: $small-tablets) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dart-btn-max {
+    @media (min-width: $small-tablets) {
+      grid-column: 1 / -1;
+    }
   }
 }
 

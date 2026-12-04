@@ -2,21 +2,54 @@
   <div class="dart-container">
 
     <div class="section__header why-us__header reveal">
-      <span class="section__eyebrow">{{whyUs.eyebrow}}</span>
-      <h2 id="why-us-title">{{whyUs.title}}</h2>
-      <p class="section__desc">{{whyUs.text}}</p>
+      <span class="section__eyebrow">Преимущества</span>
+      <h2 id="why-us-title">Почему выбирают нас</h2>
+      <p class="section__desc">Сочетаем опыт врача, деликатный подход и прозрачные условия, чтобы вы могли принять решение спокойно и без неожиданных расходов.</p>
     </div>
 
     <ul class="why-us__grid">
-      {{#each whyUs.items}}
       <li class="why-us__card reveal">
         <span class="why-us__icon">
-          <i class="{{this.icon}}" aria-hidden="true"></i>
+          <i class="fa-solid fa-user-doctor" aria-hidden="true"></i>
         </span>
-        <h3 class="why-us__card-title">{{this.title}}</h3>
-        <p class="why-us__card-text">{{this.text}}</p>
+        <h3 class="why-us__card-title">Опытный врач</h3>
+        <p class="why-us__card-text">Ахундова Сабина Сергеевна — ведущий специалист по лабиопластике с опытом более 5 000 операций.</p>
       </li>
-      {{/each}}
+      <li class="why-us__card reveal">
+        <span class="why-us__icon">
+          <i class="fa-solid fa-comments" aria-hidden="true"></i>
+        </span>
+        <h3 class="why-us__card-title">Бесплатная консультация</h3>
+        <p class="why-us__card-text">Осмотр, обсуждение показаний и план операции. Точную смету составим до начала процедуры.</p>
+      </li>
+      <li class="why-us__card reveal">
+        <span class="why-us__icon">
+          <i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i>
+        </span>
+        <h3 class="why-us__card-title">Деликатность и конфиденциальность</h3>
+        <p class="why-us__card-text">Обсуждаем детали только с вами, создаём комфортные условия и уважаем ваши ожидания.</p>
+      </li>
+      <li class="why-us__card reveal">
+        <span class="why-us__icon">
+          <i class="fa-solid fa-tags" aria-hidden="true"></i>
+        </span>
+        <h3 class="why-us__card-title">Понятная стоимость</h3>
+        <p class="why-us__card-text">Стоимость операции — 32 500 ₽. Смета до начала, без скрытых доплат.</p>
+      </li>
+      <li class="why-us__card reveal">
+        <span class="why-us__icon">
+          <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>
+        </span>
+        <h3 class="why-us__card-title">Быстрое восстановление</h3>
+        <p class="why-us__card-text">Процедура занимает 45–60 минут. На восстановление обычно требуется около 2 недель.</p>
+      </li>
+      <li class="why-us__card reveal">
+        <span class="why-us__icon">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+        </span>
+        <h3 class="why-us__card-title">Две клиники в Москве</h3>
+        <p class="why-us__card-text">Принимаем в Очаково и Чертаново. Выберите удобный филиал при записи.</p>
+      </li>
     </ul>
 
   </div>

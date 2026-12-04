@@ -152,8 +152,10 @@
   font-size: 19px;
   transition: transform .2s ease;
 
-  &--wa { background: #E7FBEE; color: #1EB152; }
-  &--tg { background: #E4F6FE; color: #1B8FCB; }
+  &--max {
+    background: #EFEBFF;
+    color: #6A3BEF;
+  }
 
   &:hover { transform: translateY($hover-lift); }
 }

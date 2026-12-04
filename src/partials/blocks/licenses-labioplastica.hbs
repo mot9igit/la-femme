@@ -3,50 +3,59 @@
     <div class="licenses__grid">
 
       <div class="licenses__content reveal">
-        <span class="section__eyebrow">{{licenses.eyebrow}}</span>
-        <h2 id="licenses-title">{{licenses.title}}</h2>
-        <p class="licenses__lead">{{licenses.text}}</p>
+        <span class="section__eyebrow">Документы и клиника</span>
+        <h2 id="licenses-title">Лицензии</h2>
+        <p class="licenses__lead">Медицинская деятельность клиники LA FEMME подтверждена лицензиями. Мы работаем официально и принимаем пациенток в оборудованных кабинетах в Москве.</p>
 
         <ul class="licenses__benefits">
-          {{#each licenses.benefits}}
           <li class="licenses__benefit">
             <span class="licenses__benefit-icon">
-              <i class="{{this.icon}}" aria-hidden="true"></i>
+              <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
             </span>
-            <span>{{this.text}}</span>
+            <span>Клинике более 11 лет</span>
           </li>
-          {{/each}}
+          <li class="licenses__benefit">
+            <span class="licenses__benefit-icon">
+              <i class="fa-solid fa-user-doctor" aria-hidden="true"></i>
+            </span>
+            <span>Опытные врачи с открытия клиники</span>
+          </li>
+          <li class="licenses__benefit">
+            <span class="licenses__benefit-icon">
+              <i class="fa-solid fa-microscope" aria-hidden="true"></i>
+            </span>
+            <span>Современное техническое оснащение</span>
+          </li>
         </ul>
 
         <figure class="licenses__clinic">
           <img
-            src="{{licenses.clinic.photo}}"
-            alt="{{licenses.clinic.alt}}"
+            src="/assets/img/clinic/enter2.jpg"
+            alt="Вход в клинику LA FEMME в Москве"
             width="1920"
             height="800"
             loading="lazy"
             decoding="async"
           >
-          <figcaption>{{licenses.clinic.caption}}</figcaption>
+          <figcaption>Клиника LA FEMME в Москве</figcaption>
         </figure>
       </div>
 
       <div class="licenses__documents reveal">
         <div class="licenses__docs">
-          {{#each licenses.documents}}
           <figure class="licenses__doc">
             <a
               class="licenses__doc-link"
-              href="{{this.image}}"
+              href="/assets/img/licenses/license-lafemme-2.webp"
               data-fancybox="licenses"
-              data-caption="{{this.number}}. {{this.registration}}. {{this.date}}"
+              data-caption="Лицензия №1. Регистрационный номер: Л041-01137-77/00337725. Дата предоставления: 24.12.2019"
               target="_blank"
               rel="noopener"
-              aria-label="{{this.alt}} — открыть в полном размере"
+              aria-label="Лицензия медицинского центра LA FEMME №1 — открыть в полном размере"
             >
               <img
-                src="{{this.image}}"
-                alt="{{this.alt}}"
+                src="/assets/img/licenses/license-lafemme-2.webp"
+                alt="Лицензия медицинского центра LA FEMME №1"
                 width="1357"
                 height="1920"
                 loading="lazy"
@@ -54,12 +63,36 @@
               >
             </a>
             <figcaption>
-              <strong>{{this.number}}</strong>
-              <span>{{this.registration}}</span>
-              <span>{{this.date}}</span>
+              <strong>Лицензия №1</strong>
+              <span>Регистрационный номер: Л041-01137-77/00337725</span>
+              <span>Дата предоставления: 24.12.2019</span>
             </figcaption>
           </figure>
-          {{/each}}
+          <figure class="licenses__doc">
+            <a
+              class="licenses__doc-link"
+              href="/assets/img/licenses/license-kristall-2.webp"
+              data-fancybox="licenses"
+              data-caption="Лицензия №2. Регистрационный номер: Л041-01137-77/00360711. Дата предоставления: 16.03.2021"
+              target="_blank"
+              rel="noopener"
+              aria-label="Лицензия медицинского центра LA FEMME №2 — открыть в полном размере"
+            >
+              <img
+                src="/assets/img/licenses/license-kristall-2.webp"
+                alt="Лицензия медицинского центра LA FEMME №2"
+                width="1357"
+                height="1920"
+                loading="lazy"
+                decoding="async"
+              >
+            </a>
+            <figcaption>
+              <strong>Лицензия №2</strong>
+              <span>Регистрационный номер: Л041-01137-77/00360711</span>
+              <span>Дата предоставления: 16.03.2021</span>
+            </figcaption>
+          </figure>
         </div>
         <p class="licenses__hint">
           <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>

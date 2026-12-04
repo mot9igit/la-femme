@@ -13,4 +13,4 @@
 <circle cx="300" cy="238" r="132" fill="#fff" opacity=".32"/>
 <circle cx="300" cy="238" r="84" fill="#fff" opacity=".55"/>
 <path d="M110 600c0-108 86-190 190-190s190 82 190 190z" fill="#fff" opacity=".38"/>
-<text x="300" y="278" font-family="Manrope, Arial, sans-serif" font-size="128" font-weight="600" fill="#C63678" text-anchor="middle" letter-spacing="2">МП</text></svg>
+<text x="300" y="278" font-family="Manrope, Arial, sans-serif" font-size="128" font-weight="600" fill="#E20050" text-anchor="middle" letter-spacing="2">МП</text></svg>

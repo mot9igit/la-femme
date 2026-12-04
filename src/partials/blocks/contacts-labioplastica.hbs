@@ -3,46 +3,70 @@
 
     <div class="section__header contacts-labi__header">
       <div>
-        <span class="section__eyebrow">{{contactsLabioplastica.eyebrow}}</span>
-        <h2 id="contacts-labi-title">{{contactsLabioplastica.title}}</h2>
+        <span class="section__eyebrow">Контакты</span>
+        <h2 id="contacts-labi-title">Как нас найти</h2>
       </div>
-      <p class="section__desc">{{contactsLabioplastica.text}}</p>
+      <p class="section__desc">LA FEMME принимает в двух клиниках Москвы. Приезжайте на консультацию или свяжитесь с нами — подскажем удобное время и как добраться.</p>
     </div>
 
     <div class="contacts-labi__layout">
       <div class="contacts-labi__clinics">
-        {{#each contactsLabioplastica.clinics}}
         <article class="contacts-labi__clinic reveal">
-          <span class="contacts-labi__clinic-number">{{#if @first}}01{{else}}02{{/if}}</span>
+          <span class="contacts-labi__clinic-number">01</span>
 
           <div class="contacts-labi__clinic-top">
-            <h3>{{this.name}}</h3>
+            <h3>Очаково</h3>
             <p class="contacts-labi__metro">
               <i class="fa-solid fa-train-subway" aria-hidden="true"></i>
-              {{this.metro}}
+              м. Озерная, МЦД-4 Очаково
             </p>
           </div>
 
           <address class="contacts-labi__address">
-            <a href="{{this.mapUrl}}" target="_blank" rel="noopener">{{this.address}}</a>
+            <a href="https://yandex.ru/maps/org/lya_famm/138156518520/" target="_blank" rel="noopener">г. Москва, ул. Б. Очаковская, д. 30</a>
           </address>
 
           <div class="contacts-labi__clinic-actions">
-            <a href="tel:{{this.phoneHref}}" class="contacts-labi__phone">
+            <a href="tel:+74994954905" class="contacts-labi__phone">
               <i class="fa-solid fa-phone" aria-hidden="true"></i>
-              {{this.phone}}
+              +7 (499) 495-49-05
             </a>
-            <a href="{{this.mapUrl}}" class="contacts-labi__route" target="_blank" rel="noopener">
+            <a href="https://yandex.ru/maps/org/lya_famm/138156518520/" class="contacts-labi__route" target="_blank" rel="noopener">
               Маршрут
               <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
           </div>
         </article>
-        {{/each}}
+        <article class="contacts-labi__clinic reveal">
+          <span class="contacts-labi__clinic-number">02</span>
+
+          <div class="contacts-labi__clinic-top">
+            <h3>Чертаново</h3>
+            <p class="contacts-labi__metro">
+              <i class="fa-solid fa-train-subway" aria-hidden="true"></i>
+              м. Пражская
+            </p>
+          </div>
+
+          <address class="contacts-labi__address">
+            <a href="https://yandex.ru/maps/org/lya_famm/102285500170/" target="_blank" rel="noopener">г. Москва, ул. Чертановская, д. 43, кор. 5</a>
+          </address>
+
+          <div class="contacts-labi__clinic-actions">
+            <a href="tel:+74994605958" class="contacts-labi__phone">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              +7 (499) 460-59-58
+            </a>
+            <a href="https://yandex.ru/maps/org/lya_famm/102285500170/" class="contacts-labi__route" target="_blank" rel="noopener">
+              Маршрут
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </article>
 
         <p class="contacts-labi__note">
           <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
-          <span>{{contactsLabioplastica.note}}</span>
+          <span>Обе клиники принимают по предварительной записи. Администратор поможет выбрать филиал и удобное время.</span>
         </p>
       </div>
 
@@ -53,8 +77,8 @@
           </span>
           <div>
             <span class="contacts-labi__info-label">Время работы</span>
-            <p>{{contactsLabioplastica.hours}}</p>
-            <small>{{contactsLabioplastica.hoursNote}}</small>
+            <p>Ежедневно с 9:00 до 20:00</p>
+            <small>Работаем без выходных</small>
           </div>
         </div>
 
@@ -64,7 +88,7 @@
           </span>
           <div>
             <span class="contacts-labi__info-label">Email</span>
-            <a href="mailto:{{contactsLabioplastica.email}}">{{contactsLabioplastica.email}}</a>
+            <a href="mailto:info@lafemme-med.ru">info@lafemme-med.ru</a>
           </div>
         </div>
 
@@ -74,7 +98,7 @@
           </span>
           <div>
             <span class="contacts-labi__info-label">Телефон</span>
-            <a href="tel:{{contactsLabioplastica.phoneHref}}">{{contactsLabioplastica.phone}}</a>
+            <a href="tel:+74994954905">+7 (499) 495-49-05</a>
           </div>
         </div>
 
@@ -83,14 +107,20 @@
             type="button"
             class="dart-btn dart-btn-primary dart-btn-block"
             data-modal-open
-            data-modal-message="{{contactsLabioplastica.cta.message}}"
+            data-modal-message="Хочу записаться на консультацию по лабиопластике."
           >
             <i class="fa-regular fa-calendar-check" aria-hidden="true"></i>
-            {{contactsLabioplastica.cta.book}}
+            Записаться
           </button>
-          <a href="tel:{{contactsLabioplastica.phoneHref}}" class="dart-btn dart-btn-outline dart-btn-block">
+          <a href="tel:+74994954905" class="dart-btn dart-btn-outline dart-btn-block">
             <i class="fa-solid fa-phone" aria-hidden="true"></i>
-            {{contactsLabioplastica.cta.call}}
+            Позвонить
+          </a>
+          <a href="https://max.ru/lafemme" class="dart-btn dart-btn-max dart-btn-block" target="_blank" rel="noopener">
+            <svg class="max-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85" clip-rule="evenodd"></path>
+            </svg>
+ Написать в MAX
           </a>
         </div>
       </aside>
@@ -112,17 +142,19 @@
       </div>
 
       <div class="contacts-labi__map-panel">
-        <h3>{{contactsLabioplastica.map.title}}</h3>
-        <p>{{contactsLabioplastica.map.text}}</p>
+        <h3>Карта проезда</h3>
+        <p>Выберите клинику, чтобы открыть точный маршрут в Яндекс.Картах.</p>
         <div class="contacts-labi__map-actions">
-          {{#each contactsLabioplastica.clinics}}
-          <a href="{{this.mapUrl}}" class="dart-btn dart-btn-outline" target="_blank" rel="noopener">
+          <a href="https://yandex.ru/maps/org/lya_famm/138156518520/" class="dart-btn dart-btn-outline" target="_blank" rel="noopener">
             <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
-            {{this.name}}
+            Очаково
           </a>
-          {{/each}}
+          <a href="https://yandex.ru/maps/org/lya_famm/102285500170/" class="dart-btn dart-btn-outline" target="_blank" rel="noopener">
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+            Чертаново
+          </a>
         </div>
-        <small>{{contactsLabioplastica.map.note}}</small>
+        <small>Схема на сайте — для ориентира. Актуальный маршрут смотрите на карте.</small>
       </div>
     </div>
 

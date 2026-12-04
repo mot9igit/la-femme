@@ -2,20 +2,39 @@
   <div class="dart-container">
 
     <div class="section__header recovery__header reveal">
-      <span class="section__eyebrow">{{recovery.eyebrow}}</span>
-      <h2 id="recovery-title">{{recovery.title}}</h2>
+      <span class="section__eyebrow">Восстановление</span>
+      <h2 id="recovery-title">Восстановление после лабиопластики</h2>
     </div>
 
     <ul class="recovery__grid">
-      {{#each recovery.cards}}
       <li class="recovery__card reveal">
         <span class="recovery__icon">
-          <i class="{{this.icon}}" aria-hidden="true"></i>
+          <i class="fa-solid fa-bed" aria-hidden="true"></i>
         </span>
-        <h3 class="recovery__time">{{this.time}}</h3>
-        <p class="recovery__text">{{this.text}}</p>
+        <h3 class="recovery__time">1–2 дня</h3>
+        <p class="recovery__text">Щадящий режим, покой и выполнение рекомендаций врача.</p>
       </li>
-      {{/each}}
+      <li class="recovery__card reveal">
+        <span class="recovery__icon">
+          <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+        </span>
+        <h3 class="recovery__time">3–7 дней</h3>
+        <p class="recovery__text">Постепенное возвращение к работе и повседневной активности.</p>
+      </li>
+      <li class="recovery__card reveal">
+        <span class="recovery__icon">
+          <i class="fa-solid fa-heart-pulse" aria-hidden="true"></i>
+        </span>
+        <h3 class="recovery__time">Около 2 недель</h3>
+        <p class="recovery__text">Основной этап восстановления у большинства пациенток.</p>
+      </li>
+      <li class="recovery__card reveal">
+        <span class="recovery__icon">
+          <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
+        </span>
+        <h3 class="recovery__time">3–4 недели</h3>
+        <p class="recovery__text">Ограничения по интимной близости, спорту, бассейну и сауне — по рекомендации врача.</p>
+      </li>
     </ul>
 
     <div class="recovery__cta reveal">
@@ -23,17 +42,17 @@
         <span class="recovery__cta-icon">
           <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
         </span>
-        <p class="recovery__cta-text">{{recovery.note}}</p>
+        <p class="recovery__cta-text">Сроки восстановления индивидуальны. Точные рекомендации даст ваш лечащий врач.</p>
       </div>
       <button
         type="button"
         class="dart-btn dart-btn-primary"
         data-modal-open
-        data-modal-message="{{recovery.cta.message}}"
+        data-modal-message="Хочу записаться на консультацию по лабиопластике."
         aria-haspopup="dialog"
         aria-controls="booking-modal"
       >
-        {{recovery.cta.label}}
+        Записаться на консультацию
         <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
       </button>
     </div>

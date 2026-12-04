@@ -2,21 +2,40 @@
   <div class="dart-container">
 
     <div class="section__header techniques__header reveal">
-      <span class="section__eyebrow">{{techniques.eyebrow}}</span>
-      <h2 id="techniques-title">{{techniques.title}}</h2>
-      <p class="section__desc">{{techniques.text}}</p>
+      <span class="section__eyebrow">Методики</span>
+      <h2 id="techniques-title">Виды лабиопластики</h2>
+      <p class="section__desc">Выбор техники зависит от анатомических особенностей, состояния тканей и ваших ожиданий.</p>
     </div>
 
     <ul class="techniques__grid">
-      {{#each techniques.items}}
       <li class="techniques__card reveal">
         <span class="techniques__icon">
-          <i class="{{this.icon}}" aria-hidden="true"></i>
+          <i class="fa-solid fa-scissors" aria-hidden="true"></i>
         </span>
-        <h3 class="techniques__card-title">{{this.title}}</h3>
-        <p class="techniques__card-text">{{this.text}}</p>
+        <h3 class="techniques__card-title">Клиновидная резекция</h3>
+        <p class="techniques__card-text">Удаление избыточной ткани малых половых губ. Подходит не всем, подбор методики — индивидуально на консультации.</p>
       </li>
-      {{/each}}
+      <li class="techniques__card reveal">
+        <span class="techniques__icon">
+          <i class="fa-solid fa-ruler-combined" aria-hidden="true"></i>
+        </span>
+        <h3 class="techniques__card-title">Линейная резекция</h3>
+        <p class="techniques__card-text">Иссечение избыточной ткани по краю губ для выравнивания формы. Подходит не всем, подбор — индивидуально на консультации.</p>
+      </li>
+      <li class="techniques__card reveal">
+        <span class="techniques__icon">
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+        </span>
+        <h3 class="techniques__card-title">Деэпителизация</h3>
+        <p class="techniques__card-text">Коррекция за счёт удаления поверхностного слоя ткани. Подходит не всем, подбор — индивидуально на консультации.</p>
+      </li>
+      <li class="techniques__card reveal">
+        <span class="techniques__icon">
+          <i class="fa-solid fa-code-branch" aria-hidden="true"></i>
+        </span>
+        <h3 class="techniques__card-title">Комбинированная методика</h3>
+        <p class="techniques__card-text">Сочетание нескольких техник. Подходит не всем, подбор — индивидуально на консультации.</p>
+      </li>
     </ul>
 
     <div class="techniques__cta reveal">
@@ -24,17 +43,17 @@
         <span class="techniques__cta-icon">
           <i class="fa-solid fa-user-doctor" aria-hidden="true"></i>
         </span>
-        <p class="techniques__cta-text">{{techniques.cta.text}}</p>
+        <p class="techniques__cta-text">Методика подбирается индивидуально на консультации с врачом.</p>
       </div>
       <button
         type="button"
         class="dart-btn dart-btn-primary"
         data-modal-open
-        data-modal-message="{{techniques.cta.message}}"
+        data-modal-message="Хочу записаться на консультацию по лабиопластике."
         aria-haspopup="dialog"
         aria-controls="booking-modal"
       >
-        {{techniques.cta.label}}
+        Записаться на консультацию
         <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
       </button>
     </div>

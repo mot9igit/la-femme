@@ -11,32 +11,90 @@
     </div>
 
     <ul class="special__grid">
-      {{#each special}}
       <li class="special-card reveal">
         <div class="special-card__media">
-          <img src="{{this.img}}" alt="{{this.title}}" width="640" height="440" loading="lazy">
-          <span class="special-card__icon"><i class="{{this.icon}}" aria-hidden="true"></i></span>
+          <img src="/assets/img/placeholders/special-1.svg" alt="Новым клиентам" width="640" height="440" loading="lazy">
+          <span class="special-card__icon"><i class="fa-solid fa-tag" aria-hidden="true"></i></span>
         </div>
         <div class="special-card__body">
-          <h3 class="special-card__title">{{this.title}}</h3>
-          <p class="special-card__text">{{this.text}}</p>
+          <h3 class="special-card__title">Новым клиентам</h3>
+          <p class="special-card__text">Опишите стартовое предложение: скидку, бесплатную консультацию или другой бонус для первого обращения.</p>
           <ul class="special-card__chips">
-            {{#each this.chips}}
-            <li>{{this}}</li>
-            {{/each}}
+            <li>Первый заказ</li>
+            <li>Понятные условия</li>
+            <li>Без скрытых платежей</li>
           </ul>
         </div>
       </li>
-      {{/each}}
+      <li class="special-card reveal">
+        <div class="special-card__media">
+          <img src="/assets/img/placeholders/special-2.svg" alt="Комплексные задачи" width="640" height="440" loading="lazy">
+          <span class="special-card__icon"><i class="fa-solid fa-boxes-stacked" aria-hidden="true"></i></span>
+        </div>
+        <div class="special-card__body">
+          <h3 class="special-card__title">Комплексные задачи</h3>
+          <p class="special-card__text">Расскажите, какие услуги можно объединить в пакет и какую выгоду получает клиент.</p>
+          <ul class="special-card__chips">
+            <li>Один подрядчик</li>
+            <li>Общий срок</li>
+            <li>Выгодная цена</li>
+          </ul>
+        </div>
+      </li>
+      <li class="special-card reveal">
+        <div class="special-card__media">
+          <img src="/assets/img/placeholders/special-3.svg" alt="Срочные проекты" width="640" height="440" loading="lazy">
+          <span class="special-card__icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></span>
+        </div>
+        <div class="special-card__body">
+          <h3 class="special-card__title">Срочные проекты</h3>
+          <p class="special-card__text">Опишите, какие задачи берёте в короткий срок и как рассчитывается стоимость срочности.</p>
+          <ul class="special-card__chips">
+            <li>Быстрый старт</li>
+            <li>Приоритет</li>
+            <li>Прозрачная доплата</li>
+          </ul>
+        </div>
+      </li>
+      <li class="special-card reveal">
+        <div class="special-card__media">
+          <img src="/assets/img/placeholders/special-4.svg" alt="Индивидуальный подход" width="640" height="440" loading="lazy">
+          <span class="special-card__icon"><i class="fa-solid fa-user-gear" aria-hidden="true"></i></span>
+        </div>
+        <div class="special-card__body">
+          <h3 class="special-card__title">Индивидуальный подход</h3>
+          <p class="special-card__text">Подчеркните, что решение собирается под задачу, а не берётся из готового шаблона.</p>
+          <ul class="special-card__chips">
+            <li>Под задачу</li>
+            <li>Гибкий состав</li>
+            <li>Персональный план</li>
+          </ul>
+        </div>
+      </li>
+      <li class="special-card reveal">
+        <div class="special-card__media">
+          <img src="/assets/img/placeholders/special-5.svg" alt="Гарантия результата" width="640" height="440" loading="lazy">
+          <span class="special-card__icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></span>
+        </div>
+        <div class="special-card__body">
+          <h3 class="special-card__title">Гарантия результата</h3>
+          <p class="special-card__text">Опишите, что входит в гарантию и как действуете, если клиента что-то не устроило.</p>
+          <ul class="special-card__chips">
+            <li>Фиксация условий</li>
+            <li>Правки</li>
+            <li>Поддержка</li>
+          </ul>
+        </div>
+      </li>
     </ul>
 
     <div class="special__note">
       <p>
         <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
-        {{specialNote}}
+        Этот блок можно использовать для акций, пакетов или особых условий. Замените тексты и изображения на свои.
       </p>
       <div class="special__note-actions">
-        <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-primary">
+        <a href="tel:+74994954905" class="dart-btn dart-btn-primary">
           <i class="fa-solid fa-phone" aria-hidden="true"></i> Позвонить
         </a>
         <a href="#booking" class="dart-btn dart-btn-outline">Оставить заявку</a>

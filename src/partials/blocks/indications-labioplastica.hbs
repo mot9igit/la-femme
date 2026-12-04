@@ -4,19 +4,47 @@
     <div class="indications__layout">
       <div class="indications__content">
         <div class="section__header indications__header reveal">
-          <span class="section__eyebrow">{{indications.eyebrow}}</span>
-          <h2 id="indications-title">{{indications.title}}</h2>
+          <span class="section__eyebrow">Показания</span>
+          <h2 id="indications-title">Когда может быть рекомендована лабиопластика</h2>
         </div>
 
         <ul class="indications__list">
-          {{#each indications.items}}
           <li class="indications__item reveal">
             <span class="indications__check">
               <i class="fa-solid fa-check" aria-hidden="true"></i>
             </span>
-            <span>{{this}}</span>
+            <span>Асимметрия или увеличение малых половых губ</span>
           </li>
-          {{/each}}
+          <li class="indications__item reveal">
+            <span class="indications__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <span>Дискомфорт при ношении белья и занятиях спортом</span>
+          </li>
+          <li class="indications__item reveal">
+            <span class="indications__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <span>Болезненные ощущения при интимной близости</span>
+          </li>
+          <li class="indications__item reveal">
+            <span class="indications__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <span>Раздражение и травматизация тканей</span>
+          </li>
+          <li class="indications__item reveal">
+            <span class="indications__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <span>Изменения после родов или возрастных изменений</span>
+          </li>
+          <li class="indications__item reveal">
+            <span class="indications__check">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+            </span>
+            <span>Желание улучшить внешний вид и повысить уверенность</span>
+          </li>
         </ul>
       </div>
 
@@ -24,17 +52,17 @@
         <span class="indications__cta-icon">
           <i class="fa-solid fa-stethoscope" aria-hidden="true"></i>
         </span>
-        <h3 class="indications__cta-title" id="indications-cta-title">{{indications.cta.title}}</h3>
-        <p class="indications__cta-text">{{indications.cta.text}}</p>
+        <h3 class="indications__cta-title" id="indications-cta-title">Решение принимает врач</h3>
+        <p class="indications__cta-text">Только врач определяет необходимость операции и отсутствие противопоказаний. Запишитесь на консультацию, чтобы обсудить вашу ситуацию.</p>
         <button
           type="button"
           class="dart-btn dart-btn-primary dart-btn-block"
           data-modal-open
-          data-modal-message="{{indications.cta.message}}"
+          data-modal-message="Хочу записаться на консультацию по лабиопластике."
           aria-haspopup="dialog"
           aria-controls="booking-modal"
         >
-          {{indications.cta.label}}
+          Записаться на консультацию
           <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
         </button>
       </aside>

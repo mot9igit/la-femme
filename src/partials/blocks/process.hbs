@@ -13,17 +13,60 @@
     </div>
 
     <ol class="process__grid">
-      {{#each process}}
       <li class="process__step reveal">
-        <span class="process__num">0{{inc @index}}</span>
-        <span class="process__icon"><i class="{{this.icon}}" aria-hidden="true"></i></span>
+        <span class="process__num">01</span>
+        <span class="process__icon"><i class="fa-solid fa-calendar-plus" aria-hidden="true"></i></span>
         <div class="process__body">
-          <h3 class="process__title">{{this.title}}</h3>
-          <p class="process__text">{{this.text}}</p>
+          <h3 class="process__title">Заявка</h3>
+          <p class="process__text">Клиент оставляет заявку на сайте, по телефону или в мессенджере.</p>
         </div>
-        <span class="process__meta"><i class="fa-regular fa-clock" aria-hidden="true"></i> {{this.meta}}</span>
+        <span class="process__meta"><i class="fa-regular fa-clock" aria-hidden="true"></i> 2 минуты</span>
       </li>
-      {{/each}}
+      <li class="process__step reveal">
+        <span class="process__num">02</span>
+        <span class="process__icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+        <div class="process__body">
+          <h3 class="process__title">Знакомство</h3>
+          <p class="process__text">Уточняете задачу, сроки, бюджет и ожидаемый результат.</p>
+        </div>
+        <span class="process__meta"><i class="fa-regular fa-clock" aria-hidden="true"></i> 15 минут</span>
+      </li>
+      <li class="process__step reveal">
+        <span class="process__num">03</span>
+        <span class="process__icon"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></span>
+        <div class="process__body">
+          <h3 class="process__title">Согласование</h3>
+          <p class="process__text">Фиксируете состав работ, стоимость и сроки в договоре или брифе.</p>
+        </div>
+        <span class="process__meta"><i class="fa-regular fa-clock" aria-hidden="true"></i> 1 день</span>
+      </li>
+      <li class="process__step reveal">
+        <span class="process__num">04</span>
+        <span class="process__icon"><i class="fa-solid fa-gears" aria-hidden="true"></i></span>
+        <div class="process__body">
+          <h3 class="process__title">Работа</h3>
+          <p class="process__text">Выполняете проект и показываете промежуточные результаты.</p>
+        </div>
+        <span class="process__meta"><i class="fa-regular fa-clock" aria-hidden="true"></i> по плану</span>
+      </li>
+      <li class="process__step reveal">
+        <span class="process__num">05</span>
+        <span class="process__icon"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></span>
+        <div class="process__body">
+          <h3 class="process__title">Сдача</h3>
+          <p class="process__text">Передаёте результат, проводите проверку и вносите правки.</p>
+        </div>
+        <span class="process__meta"><i class="fa-regular fa-clock" aria-hidden="true"></i> 1–2 дня</span>
+      </li>
+      <li class="process__step reveal">
+        <span class="process__num">06</span>
+        <span class="process__icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+        <div class="process__body">
+          <h3 class="process__title">Поддержка</h3>
+          <p class="process__text">Остаётесь на связи после завершения проекта.</p>
+        </div>
+        <span class="process__meta"><i class="fa-regular fa-clock" aria-hidden="true"></i> по договору</span>
+      </li>
     </ol>
 
     <div class="process__cta">
@@ -33,8 +76,8 @@
       </p>
       <div class="process__cta-actions">
         <a href="#booking" class="dart-btn dart-btn-primary">Оставить заявку</a>
-        <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-outline">
-          <i class="fa-solid fa-phone" aria-hidden="true"></i> {{site.phone}}
+        <a href="tel:+74994954905" class="dart-btn dart-btn-outline">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i> +7 (499) 495-49-05
         </a>
       </div>
     </div>

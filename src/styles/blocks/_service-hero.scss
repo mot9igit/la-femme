@@ -1,47 +1,13 @@
 @use '../vars' as *;
 
-// ============================================================
-//  HERO СТРАНИЦЫ УСЛУГИ — «Лабиопластика»
-// ============================================================
-
 .service-hero {
-  position: relative;
-  padding: $space-9 0 $space-14;
-  overflow: clip;
-  background:
-    radial-gradient(900px 540px at 88% 4%, rgba(233, 167, 196, .38), transparent 68%),
-    radial-gradient(720px 500px at 4% 100%, rgba(135, 231, 234, .16), transparent 72%),
-    #fff;
-
-  @media (max-width: $tablets) {
-    padding: $space-8 0 $space-10;
-  }
-}
-
-.service-hero__inner {
-  display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(380px, .82fr);
-  align-items: start;
-  gap: 64px;
-
-  @media (max-width: 1200px) {
-    gap: 40px;
-  }
-
-  @media (max-width: 991px) {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 36px;
-  }
+  min-height: calc(100svh - var(--header-h));
+  padding: 12px 0 24px;
+  background: radial-gradient(ellipse at 70% 30%, #fff 0%, #fdf0f4 75%, #f9eaf0 100%);
 }
 
 .service-breadcrumbs {
-  position: relative;
-  z-index: 1;
-  margin-bottom: $space-7;
-
-  @media (max-width: $tablets) {
-    margin-bottom: $space-5;
-  }
+  margin-bottom: 12px;
 }
 
 .service-breadcrumbs__list {
@@ -52,13 +18,9 @@
   margin: 0;
   padding: 0;
   list-style: none;
-  font-size: 13px;
+  font-size: 12px;
   line-height: 1.4;
   color: var(--text-muted);
-
-  @media (max-width: $phones) {
-    font-size: 12px;
-  }
 }
 
 .service-breadcrumbs__item {
@@ -66,305 +28,208 @@
   align-items: center;
   gap: 6px;
 
-  &:not(:last-child)::after {
-    content: '/';
-    color: var(--border-2);
-  }
+  &:not(:last-child)::after { content: '/'; color: var(--border-2); }
+  a { color: var(--text-soft); }
+  a:hover { color: var(--primary-color); }
+  [aria-current='page'] { color: var(--text); font-weight: 600; }
+}
 
-  a {
-    color: var(--text-soft);
-    transition: color .2s ease;
+.service-hero__inner {
+  display: grid;
+  position: relative;
+}
 
-    &:hover {
-      color: var(--primary-color);
-    }
-  }
-
-  [aria-current='page'] {
-    color: var(--text);
-    font-weight: 600;
-  }
+.service-hero__visual {
+  position: relative;
+  isolation: isolate;
+  min-height: clamp(580px, 70svh, 700px);
+  grid-area: 1 / 1;
 }
 
 .service-hero__content {
-  max-width: 720px;
-}
-
-@media (min-width: 992px) {
-  .service-hero__content {
-    position: sticky;
-    top: calc(var(--header-h) + #{$space-6});
-  }
+  position: relative;
+  z-index: 2;
+  width: 51%;
+  padding: clamp(32px, 5vw, 64px) 0 30px clamp(24px, 5vw, 72px);
 }
 
 .service-hero__title {
-  max-width: 14ch;
-  font-size: clamp(42px, 4.8vw, 72px);
+  max-width: 13ch;
+  font-size: clamp(36px, 4.3vw, 64px);
   font-weight: 600;
-  line-height: 1.03;
-  letter-spacing: -0.04em;
-
-  @media (max-width: $tablets) {
-    max-width: 14ch;
-    font-size: clamp(36px, 8vw, 52px);
-  }
-
-  @media (max-width: $phones) {
-    font-size: 34px;
-  }
+  line-height: 1.08;
+  letter-spacing: -.04em;
 }
 
 .service-hero__lead {
-  max-width: 58ch;
-  margin-top: $space-6;
-  font-size: 19px;
+  max-width: 32ch;
+  margin-top: 20px;
+  font-size: clamp(16px, 1.6vw, 20px);
   line-height: 1.55;
   color: var(--text-soft);
-
-  @media (max-width: $tablets) {
-    margin-top: $space-4;
-    font-size: 17px;
-  }
-}
-
-.service-hero__proof {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: $space-5;
-}
-
-.service-hero__proof-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 8px 13px;
-  border: 1px solid var(--border);
-  border-radius: $radius-pill;
-  background: rgba(255, 255, 255, .78);
-  box-shadow: $shadow-sm;
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.3;
-  color: var(--text-soft);
-
-  i {
-    flex: 0 0 auto;
-    font-size: 12px;
-    color: var(--primary-color);
-  }
-}
-
-.service-hero__benefits {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: $space-3;
-  margin-top: $space-7;
-
-  @media (max-width: 611px) {
-    grid-template-columns: minmax(0, 1fr);
-    margin-top: $space-6;
-  }
-}
-
-.service-hero__benefit {
-  display: flex;
-  align-items: flex-start;
-  gap: $space-3;
-  min-width: 0;
-  padding: $space-4;
-  border: 1px solid var(--border);
-  border-radius: $radius;
-  background: rgba(255, 255, 255, .78);
-  box-shadow: $shadow-sm;
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-}
-
-.service-hero__benefit-icon {
-  flex: 0 0 auto;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background: var(--primary-soft);
-  color: var(--primary-color);
-  font-size: 17px;
-}
-
-.service-hero__benefit-text {
-  padding-top: 2px;
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.4;
-  color: var(--text);
-}
-
-.service-hero__card {
-  width: 100%;
-  max-width: 460px;
-  margin: 0 auto;
-  overflow: hidden;
-  border: 1px solid rgba(198, 54, 120, .14);
-  border-radius: $radius-lg;
-  background: var(--white);
-  box-shadow: 0 26px 70px rgba(68, 25, 47, .14);
 }
 
 .service-hero__doctor {
+  position: absolute;
+  top: 0;
+  right: 3%;
+  bottom: 20px;
+  z-index: 1;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  justify-items: end;
+  width: 56%;
   margin: 0;
+  pointer-events: none;
 }
 
 .service-hero__doctor-photo {
-  aspect-ratio: 1 / 1;
-  background: var(--primary-soft);
-  overflow: hidden;
-
-  img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center top;
-  }
+  display: block;
+  min-height: 0;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: right bottom;
 }
 
 .service-hero__doctor-body {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  padding: $space-6 $space-6 $space-5;
-}
-
-.service-hero__doctor-role {
-  font-size: 11px;
-  font-weight: 700;
-  line-height: 1.4;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--primary-color);
+  gap: 5px;
+  width: min(65%, 350px);
+  padding: 16px 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, .96);
+  box-shadow: 0 12px 32px rgba(68, 25, 47, .08);
+  pointer-events: auto;
 }
 
 .service-hero__doctor-name {
-  font-size: 24px;
-  font-weight: 700;
-  line-height: 1.18;
-  letter-spacing: -0.025em;
+  font-size: clamp(14px, 1.6vw, 19px);
+  line-height: 1.25;
+}
+
+.service-hero__doctor-role {
+  font-size: clamp(11px, 1.1vw, 14px);
+  line-height: 1.4;
+  color: var(--text-soft);
 }
 
 .service-hero__doctor-exp {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  align-self: flex-start;
   margin-top: 6px;
-  padding: 7px 12px;
-  border-radius: $radius-pill;
-  background: var(--primary-soft);
-  color: var(--primary-color);
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.2;
+  padding-top: 9px;
+  border-top: 1px solid var(--border);
+  font-size: clamp(11px, 1.1vw, 14px);
+  line-height: 1.35;
 
-  i {
-    font-size: 12px;
-  }
+  strong { color: var(--primary-color); }
 }
 
 .service-hero__offer {
-  padding: $space-5 $space-6 $space-6;
-  border-top: 1px solid var(--border);
+  position: relative;
+  z-index: 2;
+  grid-area: 1 / 1;
+  align-self: end;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  width: 42%;
+  margin: 0 0 32px clamp(24px, 5vw, 72px);
+  padding: 18px 24px;
+  border-radius: 18px;
+  background: var(--white);
+  box-shadow: 0 10px 30px rgba(68, 25, 47, .06);
 }
 
 .service-hero__price {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: $space-4;
-  margin-bottom: 6px;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .service-hero__price-label {
   font-size: 13px;
-  font-weight: 600;
-  color: var(--text-muted);
-}
-
-.service-hero__price-value {
-  font-size: 30px;
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: -0.03em;
-  color: var(--text);
-}
-
-.service-hero__price-note {
-  margin: 0 0 $space-4;
-  font-size: 12px;
-  line-height: 1.45;
   color: var(--text-soft);
 }
 
-.service-hero__actions {
-  display: grid;
-  gap: 10px;
+.service-hero__price-value {
+  font-size: clamp(36px, 4vw, 54px);
+  line-height: 1;
+  letter-spacing: -.03em;
+  color: var(--primary-color);
 }
 
-.service-hero__disclaimer {
-  display: flex;
-  align-items: flex-start;
-  gap: 7px;
-  margin-top: $space-4;
-  padding-top: $space-4;
-  border-top: 1px dashed var(--border);
-  font-size: 12px;
-  line-height: 1.45;
-  color: var(--text-muted);
+.service-hero__price-note {
+  font-size: 13px;
+  line-height: 1.35;
+  color: var(--text-soft);
+}
 
-  i {
-    flex: 0 0 auto;
-    margin-top: 2px;
-    font-size: 12px;
-    color: var(--primary-color);
-  }
+.service-hero__cta {
+  width: 100%;
+  padding: 14px 20px;
 }
 
 @media (max-width: $tablets) {
-  .service-hero__card {
-    max-width: 520px;
-    margin-top: $space-2;
-  }
+  .service-hero { padding: 8px 0 16px; }
+  .service-breadcrumbs { margin-bottom: 8px; }
+  .service-hero__visual { min-height: clamp(540px, 72svh, 650px); }
+  .service-hero__content { width: 53%; padding: 36px 0 20px 28px; }
+  .service-hero__title { font-size: clamp(30px, 5vw, 46px); }
+  .service-hero__lead { font-size: 16px; }
+  .service-hero__offer { width: 45%; margin-left: 28px; }
+}
 
-  .service-hero__doctor-photo {
-    aspect-ratio: 4 / 3;
-
-    img {
-      object-position: center 22%;
-    }
+@media (min-width: 612px) and (max-width: 1100px) {
+  .service-hero__inner { gap: 10px; }
+  .service-hero__visual { grid-area: auto; min-height: clamp(420px, 55svh, 550px); }
+  .service-hero__content { width: 48%; }
+  .service-hero__doctor { width: 57%; }
+  .service-hero__offer {
+    grid-area: auto;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: auto;
+    margin: 0;
   }
+  .service-hero__cta { width: min(42%, 330px); }
+}
+
+@media (max-width: $big-phones) {
+  .service-hero__inner { gap: 10px; }
+  .service-hero__visual { grid-area: auto; min-height: clamp(365px, 53svh, 470px); }
+  .service-hero__content { width: 52%; padding: 40px 0 0 20px; }
+  .service-hero__title { font-size: clamp(26px, 7vw, 36px); }
+  .service-hero__lead { margin-top: 14px; font-size: 14px; line-height: 1.5; }
+  .service-hero__doctor { right: 10px; bottom: 10px; width: 65%; height: 93%; top: auto; }
+  .service-hero__doctor-body {
+    width: 86%;
+    padding: 11px 12px;
+    border-radius: 12px;
+    gap: 3px;
+  }
+  .service-hero__doctor-name { font-size: 13px; }
+  .service-hero__doctor-role,
+  .service-hero__doctor-exp { font-size: 10px; }
+  .service-hero__doctor-exp { margin-top: 4px; padding-top: 6px; }
+  .service-hero__offer {
+    grid-area: auto;
+    gap: 12px;
+    width: auto;
+    margin: 0;
+    padding: 16px 20px 20px;
+    border-radius: 18px;
+  }
+  .service-hero__price-value { font-size: 40px; }
+  .service-hero__price-note { font-size: 12px; }
+  .service-hero__cta { min-width: 0; width: 100%; padding: 13px 18px; }
 }
 
 @media (max-width: $phones) {
-  .service-hero__proof-item {
-    padding: 7px 11px;
-    font-size: 11px;
-  }
-
-  .service-hero__doctor-body {
-    padding: $space-5 $space-5 $space-4;
-  }
-
-  .service-hero__doctor-name {
-    font-size: 21px;
-  }
-
-  .service-hero__offer {
-    padding: $space-4 $space-5 $space-5;
-  }
-
-  .service-hero__price-value {
-    font-size: 27px;
-  }
+  .service-hero__content { width: 54%; padding-left: 16px; }
+  .service-hero__title { font-size: clamp(25px, 7vw, 30px); }
+  .service-hero__lead { font-size: 13px; }
 }

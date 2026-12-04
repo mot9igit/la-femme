@@ -3,41 +3,93 @@
 
     <div class="section__header faq__header">
       <div>
-        <span class="section__eyebrow">{{faqLabioplastica.eyebrow}}</span>
-        <h2>{{faqLabioplastica.title}}</h2>
+        <span class="section__eyebrow">Перед операцией</span>
+        <h2>Вопросы и ответы</h2>
       </div>
-      <p class="section__desc">{{faqLabioplastica.text}}</p>
+      <p class="section__desc">Собрали ответы на вопросы, которые чаще всего задают перед лабиопластикой. Если вашего вопроса нет — задайте его врачу на консультации.</p>
     </div>
 
     <div class="faq__layout">
       <div class="faq__list" data-accordion>
-        {{#each faqLabioplastica.items}}
-        <details class="faq__item"{{#if @index}}{{else}} open{{/if}}>
+        <details class="faq__item" open>
           <summary class="faq__question">
-            <span>{{this.q}}</span>
+            <span>Мне 23 года, у меня врождённая аномалия половых губ: малые сильно свисают и не закрываются большими. Можно ли делать лабиопластику до родов?</span>
             <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
           </summary>
           <div class="faq__answer">
-            <p>{{this.a}}</p>
+            <p>Да, пластика возможна — она не отразится на будущей беременности и родах. Единственное условие — не планировать беременность ранее чем через полгода-год после лабиопластики. Перед операцией рекомендуем записаться на консультацию.</p>
           </div>
         </details>
-        {{/each}}
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Сделала лабиопластику три недели назад. Швы зажили, отёк прошёл, результат устраивает. Можно ли уже посещать сауну и загорать?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Состояние внешних швов не всегда отражает состояние внутренних тканей: они тоже были рассечены и заживают дольше. Поэтому не спешите с сауной и загаром — дождитесь рекомендаций вашего врача.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Опасаюсь, что после операции потеряю чувствительность. Не снизятся ли ощущения и смогу ли я испытывать оргазм?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Корректно выполненная операция сохраняет чувствительность интимной зоны. Многие пациентки отмечают, что ощущения, наоборот, усиливаются — этому способствует отсутствие комплексов и удовлетворённость внешним видом.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Боюсь боли. Неужели во время операции будет больно?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Во время операции пациентки не чувствуют боли: анестезию подбирают индивидуально. После её окончания возможны неприятные ощущения, которые обычно проходят через один-два дня и купируются простыми обезболивающими.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Чем обрабатывать швы после операции?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Схему ухода назначает лечащий врач. Обычно используют перекись водорода, хлоргексидин, банеоцин или левомеколь — ежедневно, два раза в сутки. Все рекомендации даёт ваш доктор, также можно записаться на бесплатный осмотр после операции.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Прошла неделя после операции, но ещё виден отёк. Когда можно оценить окончательный результат?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>После несложной лабиопластики раны заживают примерно за две недели, к этому же времени спадает отёк. Через полтора месяца швы становятся незаметными. После сложной операции полный результат обычно виден через полтора-два месяца.</p>
+          </div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Боюсь заметных швов. Можно ли минимизировать риск?</span>
+            <i class="faq__toggle fa-solid fa-chevron-down" aria-hidden="true"></i>
+          </summary>
+          <div class="faq__answer">
+            <p>Для эстетичного шва хирург использует особую технику разрезов и сшивания тканей, а рассасывающиеся нити помогают избежать грубых рубцов. Важно следовать рекомендациям врача. Если после заживления остаётся заметный след, его можно скорректировать с помощью фототерапии или лазерного лечения.</p>
+          </div>
+        </details>
       </div>
 
       <aside class="faq__aside">
         <div class="faq__aside-card">
           <span class="faq__aside-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
-          <h3 class="faq__aside-title">{{faqLabioplastica.aside.title}}</h3>
-          <p class="faq__aside-text">{{faqLabioplastica.aside.text}}</p>
+          <h3 class="faq__aside-title">Остались вопросы?</h3>
+          <p class="faq__aside-text">Расскажите о своей ситуации — врач ответит деликатно и поможет понять, нужна ли операция.</p>
           <div class="faq__aside-actions">
-            <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-primary dart-btn-block">
-              <i class="fa-solid fa-phone" aria-hidden="true"></i> {{site.phone}}
+            <a href="tel:+74994954905" class="dart-btn dart-btn-primary dart-btn-block">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i> +7 (499) 495-49-05
             </a>
-            <a href="{{site.whatsapp}}" class="dart-btn dart-btn-whatsapp dart-btn-block" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Написать в WhatsApp
-            </a>
-            <a href="{{site.telegram}}" class="dart-btn dart-btn-telegram dart-btn-block" target="_blank" rel="noopener">
-              <i class="fa-brands fa-telegram" aria-hidden="true"></i> Написать в Telegram
+            <a href="https://max.ru/lafemme" class="dart-btn dart-btn-max dart-btn-block" target="_blank" rel="noopener">
+              <svg class="max-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                <path fill="currentColor" fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85" clip-rule="evenodd"></path>
+              </svg>
+ Написать в MAX
             </a>
           </div>
         </div>
@@ -45,7 +97,7 @@
         <div class="faq__aside-note">
           <p>
             <i class="fa-solid fa-lightbulb" aria-hidden="true"></i>
-            {{faqLabioplastica.aside.note}}
+            Решение об операции принимает врач после очной консультации. Не занимайтесь самолечением.
           </p>
         </div>
       </aside>

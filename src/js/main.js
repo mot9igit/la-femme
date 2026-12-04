@@ -274,9 +274,9 @@ const initReviewsSlider = () => {
       type: 'progressbar',
     },
     a11y: {
-      prevSlideMessage: 'Предыдущий отзыв',
-      nextSlideMessage: 'Следующий отзыв',
-      paginationBulletMessage: 'Перейти к отзыву {{index}}',
+      prevSlideMessage: $('[data-reviews-prev]', root)?.getAttribute('aria-label') || '',
+      nextSlideMessage: $('[data-reviews-next]', root)?.getAttribute('aria-label') || '',
+      paginationBulletMessage: $('[data-reviews-pagination]', root)?.dataset.bulletLabel || '',
     },
     breakpoints: {
       768: { slidesPerView: 2, spaceBetween: 20 },
@@ -342,24 +342,24 @@ const initStickyCta = () => {
   const booking = $('#booking');
   if (!bar) return;
 
-  let pastHero = false;
+  let pastSecondScreen = false;
   let formVisible = false;
 
   const sync = () => {
-    const isVisible = pastHero && !formVisible;
+    const isVisible = pastSecondScreen && !formVisible;
     bar.classList.toggle('is-visible', isVisible);
     document.body.classList.toggle('is-sticky-cta-visible', isVisible);
   };
 
-  const hero = $('.hero, .service-hero');
-  if (hero) {
+  const secondScreen = $('main > section:nth-of-type(2)');
+  if (secondScreen) {
     new IntersectionObserver(
       ([entry]) => {
-        pastHero = !entry.isIntersecting;
+        pastSecondScreen = entry.boundingClientRect.bottom <= 0;
         sync();
       },
       { threshold: 0 }
-    ).observe(hero);
+    ).observe(secondScreen);
   }
 
   if (booking) {
@@ -522,17 +522,8 @@ const initCaseFilters = () => {
       button.setAttribute('aria-pressed', String(isActive));
     });
 
-    let empty = $('.portfolio__empty', grid.parentNode);
-    if (!shown) {
-      if (!empty) {
-        empty = document.createElement('p');
-        empty.className = 'portfolio__empty';
-        empty.textContent = 'Работ по этому фильтру пока нет — посмотрите все работы.';
-        grid.parentNode.append(empty);
-      }
-    } else if (empty) {
-      empty.remove();
-    }
+    const empty = $('[data-portfolio-empty]', grid.parentNode);
+    if (empty) empty.hidden = shown > 0;
   };
 
   buttons.forEach((button) => {
@@ -571,7 +562,7 @@ const initMap = () => {
 
   const load = () => {
     const iframe = document.createElement('iframe');
-    iframe.title = `Карта: ${map.dataset.address || 'адрес'}`;
+    iframe.title = map.dataset.mapTitle || map.dataset.address || '';
     iframe.src = `https://yandex.ru/map-widget/v1/?ll=${lon}%2C${lat}&pt=${lon}%2C${lat},pm2rdm&z=17&l=map&lang=ru_RU`;
     iframe.loading = 'lazy';
     iframe.referrerPolicy = 'no-referrer-when-downgrade';

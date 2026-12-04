@@ -2,9 +2,19 @@
 <html lang="ru">
   <head>
     {{> meta }}
+
+    <title>Ваш бренд — Заголовок первого экрана с главной выгодой</title>
+    <meta name="description" content="Ваш бренд: Опишите, что вы делаете, для кого и почему к вам стоит обратиться. Достаточно одного-двух предложений.">
+    <link rel="canonical" href="https://lafemme-med.ru/">
+
+    <meta property="og:site_name" content="Ваш бренд">
+    <meta property="og:title" content="Ваш бренд — Заголовок первого экрана с главной выгодой">
+    <meta property="og:description" content="Опишите, что вы делаете, для кого и почему к вам стоит обратиться. Достаточно одного-двух предложений.">
+    <meta property="og:image" content="https://lafemme-med.ru/assets/img/placeholders/hero-bg.svg">
+    <meta property="og:url" content="https://lafemme-med.ru/">
   </head>
   <body>
-    {{> schema }}
+    {{> schema-index }}
 
     <a href="#booking" class="skip-link">Перейти к форме заявки</a>
 
@@ -29,7 +39,7 @@
       {{> footer}}
     </div>
 
-    {{> sticky-cta}}
+    {{> sticky-cta-index}}
     {{> modal}}
     {{> cookie-consent}}
 

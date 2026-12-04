@@ -4,75 +4,104 @@
     <div class="section__header contacts__header">
       <div>
         <span class="section__eyebrow">Контакты</span>
-        <h2>{{site.city}}, {{site.addressShort}}</h2>
-        <p class="section__desc">{{site.hours}}. Работаем без выходных — оставить
+        <h2>Ваш город, ул. Примерная, 1</h2>
+        <p class="section__desc">Ежедневно с 9:00 до 20:00. Работаем без выходных — оставить
           заявку можно на любой день недели.</p>
       </div>
       <div class="contacts__header-cta">
         <span class="contacts__hours-badge">
           <i class="fa-solid fa-clock" aria-hidden="true"></i>
-          {{site.hours}}
+          Ежедневно с 9:00 до 20:00
         </span>
-        <a href="#booking" class="dart-btn dart-btn-primary">{{contacts.cta.button}}</a>
+        <a href="#booking" class="dart-btn dart-btn-primary">Оставить заявку</a>
       </div>
     </div>
 
     <ul class="contacts__cards">
-      {{#each contacts.cards}}
       <li class="contact-card reveal">
-        <span class="contact-card__icon"><i class="{{this.icon}}" aria-hidden="true"></i></span>
-        <h3 class="contact-card__title">{{this.title}}</h3>
-        <p class="contact-card__value">{{this.value}}</p>
-        <p class="contact-card__note">{{this.note}}</p>
+        <span class="contact-card__icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+        <h3 class="contact-card__title">Адрес</h3>
+        <p class="contact-card__value">Ваш город, ул. Примерная, 1</p>
+        <p class="contact-card__note">Ориентир и как найти вход</p>
       </li>
-      {{/each}}
+      <li class="contact-card reveal">
+        <span class="contact-card__icon"><i class="fa-solid fa-door-open" aria-hidden="true"></i></span>
+        <h3 class="contact-card__title">Вход</h3>
+        <p class="contact-card__value">1 этаж, вход со двора</p>
+        <p class="contact-card__note">Домофон и другие детали</p>
+      </li>
+      <li class="contact-card reveal">
+        <span class="contact-card__icon"><i class="fa-solid fa-square-parking" aria-hidden="true"></i></span>
+        <h3 class="contact-card__title">Парковка</h3>
+        <p class="contact-card__value">Бесплатная парковка</p>
+        <p class="contact-card__note">Условия и количество мест</p>
+      </li>
+      <li class="contact-card reveal">
+        <span class="contact-card__icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></span>
+        <h3 class="contact-card__title">Часы работы</h3>
+        <p class="contact-card__value">Ежедневно 10:00–20:00</p>
+        <p class="contact-card__note">Работаем без выходных</p>
+      </li>
     </ul>
 
     <div class="contacts__map-wrap">
-      <div class="contacts__map" data-map data-coords="{{site.coords}}" data-address="{{site.address}}">
+      <div
+        class="contacts__map"
+        data-map
+        data-coords="37.6173,55.7558"
+        data-address="Ваш город, ул. Примерная, 1"
+        data-map-title="Карта: Ваш город, ул. Примерная, 1"
+      >
         <div class="contacts__map-fallback">
           <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
-          <p>{{site.address}}</p>
-          <a href="{{site.mapUrl}}" class="dart-btn dart-btn-primary" target="_blank" rel="noopener">
+          <p>Ваш город, ул. Примерная, 1</p>
+          <a href="https://yandex.ru/maps/?ll&#x3D;37.6173%2C55.7558&amp;z&#x3D;17" class="dart-btn dart-btn-primary" target="_blank" rel="noopener">
             Открыть на карте
           </a>
         </div>
       </div>
 
       <div class="contacts__info">
-        <h3 class="contacts__info-title">{{contacts.cta.title}}</h3>
-        <p class="contacts__info-text">{{contacts.cta.text}}</p>
+        <h3 class="contacts__info-title">Приезжайте или свяжитесь удобным способом</h3>
+        <p class="contacts__info-text">Опишите задачу по телефону, в мессенджере или через форму — специалист уточнит детали и предложит решение.</p>
 
         <ul class="contacts__routes">
-          {{#each contacts.routes}}
           <li>
             <i class="fa-solid fa-circle-chevron-right" aria-hidden="true"></i>
-            <span>{{this}}</span>
+            <span>На машине: опишите маршрут и ориентиры.</span>
           </li>
-          {{/each}}
+          <li>
+            <i class="fa-solid fa-circle-chevron-right" aria-hidden="true"></i>
+            <span>На общественном транспорте: ближайшая остановка или станция.</span>
+          </li>
+          <li>
+            <i class="fa-solid fa-circle-chevron-right" aria-hidden="true"></i>
+            <span>Пешком: опишите путь от ориентира.</span>
+          </li>
         </ul>
 
         <div class="contacts__payments">
           <span class="contacts__payments-label">Оплата:</span>
-          {{#each contacts.payments}}
-          <span class="contacts__payment">{{this}}</span>
-          {{/each}}
+          <span class="contacts__payment">Карта</span>
+          <span class="contacts__payment">Наличные</span>
+          <span class="contacts__payment">СБП</span>
+          <span class="contacts__payment">Безналичный расчёт</span>
         </div>
 
         <div class="contacts__messengers">
-          <a href="tel:{{site.phoneHref}}" class="dart-btn dart-btn-outline">
+          <a href="tel:+74994954905" class="dart-btn dart-btn-outline">
             <i class="fa-solid fa-phone" aria-hidden="true"></i> Позвонить
           </a>
-          <a href="{{site.whatsapp}}" class="dart-btn dart-btn-whatsapp" target="_blank" rel="noopener">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp
-          </a>
-          <a href="{{site.telegram}}" class="dart-btn dart-btn-telegram" target="_blank" rel="noopener">
-            <i class="fa-brands fa-telegram" aria-hidden="true"></i> Telegram
+          <a href="https://max.ru/lafemme" class="dart-btn dart-btn-max" target="_blank" rel="noopener">
+            <svg class="max-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <path fill="currentColor" fill-rule="evenodd" d="M50.76 0c27.53 0 49.12 22.34 49.12 49.89S77.61 99.23 51.02 99.23c-9.43 0-14.01-1.33-21.37-6.54-.5-.36-1.2-.26-1.63.19-5.66 6.04-20.17 10.28-20.83 2.03C7.19 80.53 0 71.18 0 49.61 0 21.3 23.22 0 50.76 0m.77 24.55c-13.07-.68-23.26 8.39-25.51 22.58-1.86 11.75 1.44 26.07 4.26 26.8 1.2.3 4.08-1.9 6.18-3.88.4-.37.99-.44 1.45-.15 3.27 2 6.97 3.5 11.05 3.71 13.42.7 25.3-9.8 26-23.21.71-13.42-10.01-25.14-23.43-25.85" clip-rule="evenodd"></path>
+            </svg>
+ Написать в MAX
           </a>
         </div>
 
         <p class="contacts__phone">
-          <a href="tel:{{site.phoneHref}}">{{site.phone}}</a>
+          <a href="tel:+74994954905">+7 (499) 495-49-05</a>
         </p>
       </div>
     </div>
